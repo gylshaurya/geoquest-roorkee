@@ -5,6 +5,7 @@ export function createCampusMap(onSelect){
  const base=L.map('map',{...options,maxBounds:bounds.pad(.6),maxBoundsViscosity:.6,wheelPxPerZoomLevel:24,wheelDebounceTime:16,keyboardPanDelta:160,inertiaDeceleration:1500,bounceAtZoomLimits:false});
  const focus=L.map('mapFocus',{...options,dragging:false,touchZoom:false,doubleClickZoom:false,scrollWheelZoom:false,boxZoom:false,keyboard:false});
  const tiles={maxNativeZoom:18,maxZoom:22,noWrap:true,updateWhenIdle:false,keepBuffer:3};L.tileLayer(TILE_URL,tiles).addTo(base);L.tileLayer(TILE_URL,tiles).addTo(focus);
+ L.polygon(CAMPUS_OUTLINE,{color:'#b9d88b',weight:2,opacity:.85,fill:false,interactive:false,lineJoin:'round',lineCap:'round'}).addTo(base);
  const baseMarkers=L.layerGroup().addTo(base),focusMarkers=L.layerGroup().addTo(focus),canvas=document.createElement('canvas');let frame=0,ready=false;
  function update(){
   frame=0;if(!ready)return;const size=base.getSize();focus.setView(base.getCenter(),base.getZoom(),{animate:false});
