@@ -9,7 +9,7 @@ const defaultLocate = () => new Promise((resolve,reject) => {
 });
 export async function createGame({ locate=defaultLocate, storage }={}) {
  if(!storage){try{storage=window.localStorage;}catch{storage={getItem:()=>null,setItem:()=>{throw Error('Storage unavailable');}};} }
- let stations=[],progress=loadProgress(storage),session=null,map;
+ let stations=[],progress=loadProgress(storage),session=null,map,demoMode=false;
  let toastTimer;
  function toast(message){$('#toast').textContent=message;$('#toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').hidden=true,5000);}
  function renderTrail(){
@@ -29,8 +29,8 @@ export async function createGame({ locate=defaultLocate, storage }={}) {
   const s=session.station;
   $('#missionStage').textContent='YOUR NEXT DISCOVERY';
   $('#missionBody').innerHTML=`<div class="arrival-card"><span class="arrival-icon">⌖</span><div><h3>Start with a safe place to stand</h3><p>Stay on an allowed public path within about 80 m of the pin. You do not need to stand on the feature itself.</p><button id="arrivalButton" class="primary">Check my location</button><p id="arrivalMessage" class="arrival-message" role="status">${esc(message)}</p></div></div><div class="level-cover">${photo(s)}</div><p class="level-story">${esc(s.story)}</p><div class="level-chips"><span>${s.steps.length} short tasks</span><span>Up to ${s.steps.length*40} points</span></div><p class="safety-note">${esc(human(s.safety))}</p><button id="startLevel" class="primary full" disabled>Start this level</button>`;
-  $('#arrivalButton').onclick=checkLocation;
-  $('#startLevel').onclick=()=>{if(!arrivalValid(session.arrival)){renderIntro('Please check your location first.');return;}session.index=Math.max(0,session.index);renderStep();};
+  if(demoMode){$('#missionBody .arrival-card').innerHTML='<div><h3>Presenter demo</h3><p>Location checks are off. The puzzles and lessons work as usual.</p></div>';$('#startLevel').disabled=false;}else{$('#arrivalButton').onclick=checkLocation;}
+  $('#startLevel').onclick=()=>{if(!demoMode&&!arrivalValid(session.arrival)){renderIntro('Please check your location first.');return;}session.index=Math.max(0,session.index);renderStep();};
  }
  async function checkLocation(){
   const active=session,button=$('#arrivalButton');if(active.busy)return;active.busy=true;
@@ -46,7 +46,7 @@ export async function createGame({ locate=defaultLocate, storage }={}) {
    active.busy=false;button.disabled=false;button.textContent='Try location again';$('#arrivalMessage').textContent=error.code===1?'Location access is off. Enable it for this site in your browser settings, then retry.':'We could not get your location. Check that location is on and try again from a safe open area.';
   }
  }
- function requireArrival(){if(arrivalValid(session?.arrival))return true;renderIntro('Your location check has expired. Check again to continue where you left off.');$('#missionDialog').scrollTop=0;return false;}
+ function requireArrival(){if(demoMode||arrivalValid(session?.arrival))return true;renderIntro('Your location check has expired. Check again to continue where you left off.');$('#missionDialog').scrollTop=0;return false;}
  function renderStep(){
   if(!requireArrival())return;
   const a=session,s=a.station;if(a.index>=s.steps.length){finishLevel();return;}
@@ -97,7 +97,7 @@ export async function createGame({ locate=defaultLocate, storage }={}) {
   $('#answerFeedback').scrollIntoView({block:'nearest',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
  }
  function finishLevel(){
-  if(!requireArrival())return;const a=session,record=completeRecord(a);progress[a.station.id]=record;
+  if(!requireArrival())return;const a=session,record=completeRecord(a,Date.now(),{demo:demoMode});progress[a.station.id]=record;
   try{saveProgress(storage,progress);}catch{toast('This browser could not save your progress. Keep this tab open for now.');}
   renderTrail();$('#missionStage').textContent='DISCOVERY COMPLETE';
   $('#missionBody').innerHTML=`<div class="reward-card"><div class="reward-mark" aria-hidden="true">✦</div><span class="eyebrow">YOU FOLLOWED THE EVIDENCE</span><h3>${esc(a.station.title)}</h3><div class="points-earned">+${record.xp} points</div><p>You made an observation, worked out a result, and learned something new.</p><div class="reward-lesson"><b>${esc(a.station.steps[0].lesson.title)}</b><p>${esc(a.station.steps[0].lesson.text)}</p></div></div><button id="backToTrail" class="primary full">Find my next stop</button><button id="seeJournal" class="quiet full">See my field journal</button>`;
@@ -109,6 +109,7 @@ export async function createGame({ locate=defaultLocate, storage }={}) {
   $('#journalDialog').showModal();
  }
  document.querySelectorAll('[data-close]').forEach(button=>button.onclick=()=>$('#'+button.dataset.close).close());
+ $('#demoButton').onclick=()=>{demoMode=!demoMode;$('#demoButton').textContent=demoMode?'Leave demo mode':'Presenter demo';$('#demoButton').setAttribute('aria-pressed',String(demoMode));toast(demoMode?'Demo mode is on. Location checks are skipped.':'Demo mode is off. Visit each stop to play.');};
  $('#helpButton').onclick=()=>$('#helpDialog').showModal();$('#journalButton').onclick=openJournal;
  $('#missionDialog').addEventListener('close',()=>{session=null;});
  try{

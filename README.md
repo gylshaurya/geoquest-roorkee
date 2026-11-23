@@ -26,7 +26,7 @@ Do not enter roads, drains, work areas, planted beds, electrical enclosures or r
 
 ## Verification
 
-`npm test` covers all 11 field calculations, content shape, image targets, location boundaries, expiry, completion, storage and the 10-frame correction. `tests/harness.html` injects simulated location only for local browser QA. It is not included in the build. Public pages have no practice or test mode, including when `?test=1` is added.
+`npm test` covers all 11 field calculations, content shape, image targets, location boundaries, expiry, completion, storage and the 10-frame correction. `tests/harness.html` injects simulated location only for local browser QA. It is not included in the build. The small Presenter demo button at the bottom of the trail skips only the location check for room presentations. Demo mode resets when the page reloads. Completed demo records are marked as demo and store no arrival. Adding `?test=1` does not enable demo mode.
 
 
 Leaflet is distributed under its BSD 2-Clause license. See `public/vendor/LICENSE`. Satellite and map credits remain visible in the game. Campus photographs were supplied for this educational project.

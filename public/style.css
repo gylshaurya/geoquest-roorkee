@@ -11,3 +11,5 @@
 @media(max-width:360px){.trail-route .station-card{width:90%;grid-template-columns:60px 1fr}.station-thumb{width:60px;height:80px}.trail-route .station-card strong{font-size:15px}}
 /* Keep Leaflet's internal pane layers below the sharp focus and controls. */
 .map-canvas{z-index:0}.map-focus{z-index:2}
+
+.demo-button{display:block;margin:18px auto 0;padding:8px 12px;background:transparent;color:var(--muted);font-size:12px;text-decoration:underline;text-underline-offset:3px;font-weight:500}.demo-button[aria-pressed="true"]{color:var(--green);background:#e8f0df;text-decoration:none}
