@@ -24,6 +24,5 @@ Do not enter roads, drains, work areas, planted beds, electrical enclosures or r
 
 `npm test` covers all 11 field calculations, content shape, image targets, location boundaries, expiry, completion, storage and the 10-frame correction. `tests/harness.html` injects simulated location only for local browser QA. It is not included in the build. Public pages have no practice or test mode, including when `?test=1` is added.
 
-Geology background: [USGS volcano education](https://www.usgs.gov/programs/VHP/volcanoes-can-affect-climate), [NPS geological structures](https://www.nps.gov/subjects/geology/structural-geology.htm). Lessons simplify concepts for beginners.
 
 Leaflet is distributed under its BSD 2-Clause license. See `public/vendor/LICENSE`. Satellite and map credits remain visible in the game. Campus photographs were supplied for this educational project.
