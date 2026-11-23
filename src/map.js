@@ -1,5 +1,4 @@
 import { CAMPUS_OUTLINE } from './campus.js';
-import { escapeHTML } from './core.js';
 const TILE_URL='https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}';
 export function createCampusMap(onSelect){
  const L=window.L,bounds=L.latLngBounds(CAMPUS_OUTLINE),options={zoomControl:false,attributionControl:false,zoomSnap:.25,zoomDelta:1,maxZoom:22,zoomAnimation:false,fadeAnimation:false,markerZoomAnimation:false};

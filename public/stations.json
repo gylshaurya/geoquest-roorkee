@@ -12,7 +12,7 @@
       "task": "",
       "answerType": "auto",
       "unit": "",
-      "safety": "View from a allowed pedestrian space at ground level. Keep entrances clear. Do not enter the building or climb to inspect the frames.",
+      "safety": "View from an allowed pedestrian space at ground level. Keep entrances clear. Do not enter the building or climb to inspect the frames.",
       "strike": null,
       "dip": null,
       "dipDirection": null,
@@ -42,7 +42,7 @@
         {
           "type": "field",
           "title": "Count the zigzags on site",
-          "prompt": "From a safe public walkway, count the complete V frames on BOTH sides of the tower. There are 10 in the full view. Each V has two sloping sides. If a frame is hidden, use the photo to check your count.",
+          "prompt": "From a safe public walkway, count the complete V frames on BOTH sides of the tower. Each V has two sloping sides. If a frame is hidden, use the photo to check your count.",
           "inputs": [
             {
               "label": "Complete V frames counted",
@@ -289,7 +289,7 @@
         {
           "type": "field",
           "title": "Estimate a tiny stack",
-          "prompt": "Stay on a allowed public path. Pick a short run of visible sheets, count them, and roughly estimate their combined thickness in millimetres. If the stack has moved or is not safely visible, use the reference photo for your estimate while at the nearby safe stop. Do not approach or touch the pile.",
+          "prompt": "Stay on an allowed public path. Pick a short run of visible sheets, count them, and roughly estimate their combined thickness in millimetres. If the stack has moved or is not safely visible, use the reference photo for your estimate while at the nearby safe stop. Do not approach or touch the pile.",
           "inputs": [
             {
               "label": "Sheets in your chosen run",
@@ -690,7 +690,7 @@
         {
           "type": "field",
           "title": "Compare the two arms",
-          "prompt": "Stay on a allowed path. Estimate the apparent angle to horizontal of the long curb edge and the short projecting arm, in the same view. Use the reference photo at the safe stop if needed. Treat them as outlines in a model; do not touch or step into the edging.",
+          "prompt": "Stay on an allowed path. Estimate the apparent angle to horizontal of the long curb edge and the short projecting arm, in the same view. Use the reference photo at the safe stop if needed. Treat them as outlines in a model; do not touch or step into the edging.",
           "inputs": [
             {
               "label": "Long arm angle",
@@ -1191,7 +1191,7 @@
         {
           "type": "field",
           "title": "Read the garden bands",
-          "prompt": "From a allowed pavement, count the nested planting zones from the green centre outward. Do not cross traffic or enter the island. Use the reference photo at the nearby stop if needed. For our miniature map, assign each zone a width of 2 m.",
+          "prompt": "From an allowed pavement, count the nested planting zones from the green centre outward. Do not cross traffic or enter the island. Use the reference photo at the nearby stop if needed. For our miniature map, assign each zone a width of 2 m.",
           "inputs": [
             {
               "label": "Planting zones counted",
@@ -1278,7 +1278,7 @@
       "answer": null,
       "tolerance": null,
       "unit": "",
-      "safety": "View only from a allowed ground-level pedestrian space. Keep doors and paths clear. Do not climb, touch facade elements or enter restricted building areas.",
+      "safety": "View only from an allowed ground-level pedestrian space. Keep doors and paths clear. Do not climb, touch facade elements or enter restricted building areas.",
       "title": "The Tall Stripes",
       "image": "assets/station-11-0.jpg",
       "story": "Look for the narrow upright shapes between the windows.",
@@ -1303,7 +1303,7 @@
         {
           "type": "field",
           "title": "Count the upright fins",
-          "prompt": "From a allowed walkway, find the row of three narrow grey fins near the middle of the facade. Count those fins, ignoring the large grey tower. Each fin has two long upright side edges. Keep entrances clear.",
+          "prompt": "From an allowed walkway, find the row of three narrow grey fins near the middle of the facade. Count those fins, ignoring the large grey tower. Each fin has two long upright side edges. Keep entrances clear.",
           "inputs": [
             {
               "label": "Narrow fins counted",
@@ -1377,7 +1377,7 @@
         {
           "type": "fieldnote",
           "title": "Follow a set of traces",
-          "prompt": "If you can safely view the facade from a allowed walkway, describe two upright grey edges and whether they appear roughly parallel. Otherwise use the photo. Keep your observation separate from the geological model.",
+          "prompt": "If you can safely view the facade from an allowed walkway, describe two upright grey edges and whether they appear roughly parallel. Otherwise use the photo. Keep your observation separate from the geological model.",
           "hint": "Describe the lines you see; you do not need to identify a rock type or enter the building.",
           "explanation": "Your field note records the repeated pattern without treating manufactured columns as natural rock.",
           "lesson": {

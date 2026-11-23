@@ -16,7 +16,7 @@ export async function createGame({ locate=defaultLocate, storage }={}) {
   const complete=stations.filter(s=>progress[s.id]).length;
   $('#completedCount').textContent=`${complete} / ${stations.length}`;
   $('#xpCount').textContent=stations.reduce((sum,s)=>sum+(progress[s.id]?.xp||0),0);
-  $('#stationList').innerHTML=stations.map((s,i)=>`<button class="station-card ${progress[s.id]?'is-complete':''}" data-station="${esc(s.id)}"><span class="station-number">${progress[s.id]?'✓':String(i+1).padStart(2,'0')}</span><span><strong>${esc(s.title)}</strong><small>${s.steps.length} short tasks${progress[s.id]?' · Completed':''}</small></span><span class="station-symbol" aria-hidden="true">◈</span></button>`).join('');
+  $('#stationList').innerHTML=stations.map((s,i)=>`<button class="station-card ${progress[s.id]?'is-complete':''}" data-station="${esc(s.id)}"><span class="station-number">${progress[s.id]?'✓':String(i+1).padStart(2,'0')}</span><img class="station-thumb" src="${esc(s.image)}" alt="" loading="lazy"><span class="station-label"><small class="checkpoint-label">${progress[s.id]?'DISCOVERED':'CHECKPOINT '+String(i+1).padStart(2,'0')}</small><strong>${esc(s.title)}</strong><small>${s.steps.length} short tasks${progress[s.id]?' · Completed':''}</small></span><span class="station-symbol" aria-hidden="true">◈</span></button>`).join('');
   $('#stationList').querySelectorAll('[data-station]').forEach(button=>button.onclick=()=>openStation(stations.find(s=>s.id===button.dataset.station)));
   map?.setStations(stations,progress);
  }

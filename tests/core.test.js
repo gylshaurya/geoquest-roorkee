@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {validateStations,checkField,fieldExpected,checkNumber,hitTarget,assessArrival,arrivalValid,ARRIVAL_AGE,completeRecord,saveProgress,loadProgress} from '../src/core.js';
+const stations=JSON.parse(fs.readFileSync(new URL('../public/stations.json',import.meta.url))).stations;
+test('all 11 levels have valid tasks, lessons and local photos',()=>{
+ assert.equal(validateStations(stations).length,11);
+ for(const s of stations){assert.ok(fs.existsSync(new URL('../public/'+s.image,import.meta.url)));assert.ok(!/fold|fault|joint|bedding|lava|dike|sill|unconformity|rift/i.test(s.title));
+ for(const step of s.steps){assert.ok(step.lesson.text.length>60);if(step.type==='hotspot'){assert.ok(hitTarget(step,step.x,step.y));assert.ok(!hitTarget(step,step.x+100,step.y+100));}if(step.type==='number'){assert.ok(checkNumber(step,step.answer));assert.ok(!checkNumber(step,NaN));}}
+ }
+});
+for(const s of stations){const step=s.steps.find(x=>x.type==='field');test(s.title+' field calculation and invalid readings',()=>{const values=step.inputs.map(i=>i.reference??(i.integer?Math.ceil((i.min+i.max)/2):(i.min+i.max)/2));const answer=fieldExpected(step,values);assert.ok(Number.isFinite(answer));assert.ok(checkField(step,values,answer).ok);assert.ok(!checkField(step,values,answer+step.tolerance+2).ok);assert.ok(!checkField(step,values.map(()=>NaN),answer).ok);assert.ok(!checkField(step,values,NaN).ok);assert.ok(!checkField(step,values.map((v,i)=>step.inputs[i].max+1),answer).ok);});}
+test('10 complete V frames gives 20 sides',()=>{const step=stations[0].steps[1];assert.ok(checkField(step,[10],20).ok);assert.ok(!checkField(step,[5],10).ok);assert.ok(!checkField(step,[10],10).ok);});
+test('location gate accepts nearby fixes and rejects remote or uncertain ones',()=>{const s=stations[0],p=(lat=s.lat,accuracy=8)=>({coords:{latitude:lat,longitude:s.lng,accuracy}});assert.ok(assessArrival(p(),s,100).ok);assert.equal(assessArrival(p(s.lat+.01),s).reason,'distance');assert.equal(assessArrival(p(s.lat,101),s).reason,'accuracy');assert.ok(!assessArrival({},s).ok);assert.ok(arrivalValid({ok:true,at:100},100+ARRIVAL_AGE));assert.ok(!arrivalValid({ok:true,at:100},101+ARRIVAL_AGE));assert.ok(!arrivalValid(null));});
+test('completion requires arrival and all tasks, scoring counts retries',()=>{const session={station:stations[0],index:stations[0].steps.length,answers:stations[0].steps.map((s,i)=>({stepId:s.id,correct:i!==0,attempts:i===1?2:1})),arrival:{ok:true,at:100,distance:5,accuracy:8}};assert.equal(completeRecord(session,100).xp,160);assert.throws(()=>completeRecord({...session,arrival:null},100));assert.throws(()=>completeRecord({...session,index:0},100));assert.throws(()=>completeRecord({...session,answers:[]},100));});
+test('progress survives reload and corrupt storage resets safely',()=>{let value;const storage={setItem:(k,v)=>value=v,getItem:()=>value};saveProgress(storage,{one:{xp:100}});assert.equal(loadProgress(storage).one.xp,100);value='{broken';assert.deepEqual(loadProgress(storage),{});value='{"version":0,"completed":{}}';assert.deepEqual(loadProgress(storage),{});});
+test('player text has no em dashes or public test controls',()=>{assert.ok(!/[\u2014]/.test(fs.readFileSync(new URL('../public/stations.json',import.meta.url),'utf8')));const html=fs.readFileSync(new URL('../public/index.html',import.meta.url),'utf8');assert.ok(!/test mode|practice mode|builder/i.test(html));});

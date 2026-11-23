@@ -47,6 +47,6 @@ export function validateStations(stations) {
 export function saveProgress(storage,progress){storage.setItem('geoquest-progress-v1',JSON.stringify({version:PROGRESS_VERSION,completed:progress}));}
 export function loadProgress(storage){try{const p=JSON.parse(storage.getItem('geoquest-progress-v1'));return p?.version===PROGRESS_VERSION&&p.completed&&typeof p.completed==='object'?p.completed:{};}catch{return {};}}
 export function completeRecord(session,now=Date.now()) {
- if(!arrivalValid(session.arrival,now)||session.index<session.station.steps.length)throw Error('Finish the on-site tasks first');
+ if(!arrivalValid(session.arrival,now)||session.index<session.station.steps.length||session.answers.length!==session.station.steps.length)throw Error('Finish the on-site tasks first');
  return {at:new Date(now).toISOString(),xp:session.answers.reduce((sum,a)=>sum+(a.correct&&a.attempts===1?40:20),0),answers:session.answers,arrival:{distance:Math.round(session.arrival.distance),accuracy:Math.round(session.arrival.accuracy)}};
 }
