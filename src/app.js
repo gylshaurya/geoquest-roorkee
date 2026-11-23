@@ -28,7 +28,7 @@ export async function createGame({ locate=defaultLocate, storage }={}) {
  function renderIntro(message=''){
   const s=session.station;
   $('#missionStage').textContent='YOUR NEXT DISCOVERY';
-  $('#missionBody').innerHTML=`<div class="arrival-card"><span class="arrival-icon">⌖</span><div><h3>Start with a safe place to stand</h3><p>Stay on an allowed public path within about 80 m of the pin. You do not need to stand on the feature itself.</p><button id="arrivalButton" class="primary">Check my location</button><p id="arrivalMessage" class="arrival-message" role="status">${esc(message)}</p></div></div><div class="level-cover">${photo(s)}</div><p class="level-story">${esc(s.story)}</p><div class="level-chips"><span>${s.steps.length} short tasks</span><span>Up to ${s.steps.length*40} points</span></div><p class="safety-note">${esc(human(s.safety))}</p><button id="startLevel" class="primary full" disabled>Start this level</button>`;
+  $('#missionBody').innerHTML=`<div class="arrival-card"><span class="arrival-icon">⌖</span><div><h3>Ready to explore?</h3><p>Get within about 80 m of the pin, then check your location.</p><button id="arrivalButton" class="primary">Check my location</button><p id="arrivalMessage" class="arrival-message" role="status">${esc(message)}</p></div></div><div class="level-cover">${photo(s)}</div><p class="level-story">${esc(s.story)}</p><div class="level-chips"><span>${s.steps.length} short tasks</span><span>Up to ${s.steps.length*40} points</span></div><button id="startLevel" class="primary full" disabled>Start this level</button>`;
   if(demoMode){$('#missionBody .arrival-card').innerHTML='<div><h3>Presenter demo</h3><p>Location checks are off. The puzzles and lessons work as usual.</p></div>';$('#startLevel').disabled=false;}else{$('#arrivalButton').onclick=checkLocation;}
   $('#startLevel').onclick=()=>{if(!demoMode&&!arrivalValid(session.arrival)){renderIntro('Please check your location first.');return;}session.index=Math.max(0,session.index);renderStep();};
  }
@@ -39,11 +39,11 @@ export async function createGame({ locate=defaultLocate, storage }={}) {
    const position=await locate(active.station);
    if(session!==active||!$('#missionDialog').open)return;
    const result=assessArrival(position,active.station);active.busy=false;
-   if(!result.ok){button.disabled=false;button.textContent='Try location again';$('#arrivalMessage').textContent=result.reason==='accuracy'?`Your location is a little uncertain, about ±${Math.round(result.accuracy)} m. Stay in a safe open area and try again.`:result.reason==='distance'?`You are about ${Math.round(result.distance)} m away. Reach a safe public viewing area within about 80 m. Never enter a restricted or unsafe area to get closer.`:'We could not read your location. Please try again.';return;}
-   active.arrival=result;button.textContent='✓ Location checked';$('#arrivalMessage').textContent=`You are about ${Math.round(result.distance)} m from the pin. Stay on the safe path.`;button.closest('.arrival-card').classList.add('arrived');$('#startLevel').disabled=false;
+   if(!result.ok){button.disabled=false;button.textContent='Try location again';$('#arrivalMessage').textContent=result.reason==='accuracy'?`Your location is a little uncertain, about ±${Math.round(result.accuracy)} m. Try again in an open area.`:result.reason==='distance'?`You are about ${Math.round(result.distance)} m away. Get within about 80 m of the pin, then try again.`:'We could not read your location. Please try again.';return;}
+   active.arrival=result;button.textContent='✓ Location checked';$('#arrivalMessage').textContent=`You are about ${Math.round(result.distance)} m from the pin. You’re ready to begin.`;button.closest('.arrival-card').classList.add('arrived');$('#startLevel').disabled=false;
   }catch(error){
    if(session!==active||!$('#missionDialog').open)return;
-   active.busy=false;button.disabled=false;button.textContent='Try location again';$('#arrivalMessage').textContent=error.code===1?'Location access is off. Enable it for this site in your browser settings, then retry.':'We could not get your location. Check that location is on and try again from a safe open area.';
+   active.busy=false;button.disabled=false;button.textContent='Try location again';$('#arrivalMessage').textContent=error.code===1?'Location access is off. Enable it for this site in your browser settings, then retry.':'We could not get your location. Check that location is on and try again.';
   }
  }
  function requireArrival(){if(demoMode||arrivalValid(session?.arrival))return true;renderIntro('Your location check has expired. Check again to continue where you left off.');$('#missionDialog').scrollTop=0;return false;}

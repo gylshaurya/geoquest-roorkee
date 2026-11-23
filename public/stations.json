@@ -42,7 +42,7 @@
         {
           "type": "field",
           "title": "Sight a sloping trace",
-          "prompt": "Stay on the public walkway, well outside the electrical enclosure. Roughly estimate a lower sloping bar’s angle to horizontal; use a phone phone angle tool as a sighting guide, or use the photo from the safe stop if the gate is not visible. Work out its complementary angle. Never approach or touch the gate.",
+          "prompt": "Estimate a lower sloping bar’s angle to horizontal. Use a phone angle tool as a sighting guide, or estimate it from the photo. Work out its complementary angle.",
           "inputs": [
             {
               "label": "Estimated bar angle to horizontal",
@@ -174,7 +174,7 @@
         {
           "type": "field",
           "title": "Compare a rounded shape",
-          "prompt": "From a safe public viewing area, choose one rounded outline and estimate its apparent width and height in the same units. Finger-widths held at arm’s length are fine. If the forms are hidden, use the photo while at the safe stop. Do not touch the objects or enter vegetation.",
+          "prompt": "Choose one rounded outline in the photo and estimate its apparent width and height in the same units. Finger-widths held at arm’s length are fine.",
           "inputs": [
             {
               "label": "Apparent width",
@@ -257,7 +257,7 @@
         {
           "type": "fieldnote",
           "title": "Make the evidence test",
-          "prompt": "Write one resemblance to pillow lava and one piece of evidence you would still need before identifying the material as pillow basalt. Use only the photo; do not handle the objects.",
+          "prompt": "Write one resemblance to pillow lava and one piece of evidence you would still need before identifying the material as pillow basalt.",
           "hint": "For example, distinguish a rounded outline from evidence about rock composition or a chilled outer margin.",
           "explanation": "Your note separates an model from an identification. It is saved for review rather than automatically judged as a geological diagnosis.",
           "lesson": {
@@ -310,7 +310,7 @@
         {
           "type": "field",
           "title": "Find the two high sides",
-          "prompt": "Stay on a safe public walkway away from the drain. Identify the higher side on the left and the higher side on the right of the low strip; use the reference photo at the nearby stop if you cannot see safely. On our game map, assign 10 m from the centre to each side.",
+          "prompt": "In the photo, identify the higher side on the left and the higher side on the right of the low strip. On our game map, assign 10 m from the centre to each side.",
           "inputs": [
             {
               "label": "Higher sides bordering the low strip",
@@ -425,7 +425,7 @@
         {
           "type": "field",
           "title": "Compare the two arms",
-          "prompt": "Stay on an allowed path. Estimate the apparent angle to horizontal of the long curb edge and the short projecting arm, in the same view. Use the reference photo at the safe stop if needed. Treat them as outlines in a model; do not touch or step into the edging.",
+          "prompt": "Estimate the apparent angle to horizontal of the long curb edge and the short projecting arm, in the same view. Use the reference photo if needed. Treat them as outlines in a model.",
           "inputs": [
             {
               "label": "Long arm angle",
@@ -564,7 +564,7 @@
         {
           "type": "field",
           "title": "Read the garden bands",
-          "prompt": "From an allowed pavement, count the nested planting zones from the green centre outward. Do not cross traffic or enter the island. Use the reference photo at the nearby stop if needed. For our miniature map, assign each zone a width of 2 m.",
+          "prompt": "Count the nested planting zones from the green centre outward in the photo. For our miniature map, assign each zone a width of 2 m.",
           "inputs": [
             {
               "label": "Planting zones counted",
@@ -623,7 +623,7 @@
         {
           "type": "fieldnote",
           "title": "Sketch a tiny geological map",
-          "prompt": "Using the photo, sketch or describe the inner green zone and two surrounding boundaries. Give each zone a different colour or letter. Do not walk into the traffic island.",
+          "prompt": "Using the photo, sketch or describe the inner green zone and two surrounding boundaries. Give each zone a different colour or letter.",
           "hint": "A simple labelled drawing is enough. The outer curb is a road edge, not automatically another geological layer.",
           "explanation": "Your field-journal entry turns a familiar campus pattern into a simple map. The app records this observation without claiming that the garden is real rock strata.",
           "lesson": {
@@ -676,7 +676,7 @@
         {
           "type": "field",
           "title": "Count the zigzags on site",
-          "prompt": "From a safe public walkway, count the complete V frames on BOTH sides of the tower. Each V has two sloping sides. If a frame is hidden, use the photo to check your count.",
+          "prompt": "Count the complete V frames on BOTH sides of the tower. Each V has two sloping sides. If a frame is hidden, use the photo to check your count.",
           "inputs": [
             {
               "label": "Complete V frames counted",
@@ -737,8 +737,8 @@
         {
           "type": "fieldnote",
           "title": "Check it on campus",
-          "prompt": "Visit the pinned viewing area if allowed. Without blocking access, move a few steps along the walkway and describe how one V changes in appearance. Does the viewing angle affect the shape you see? If access is unavailable, record that and describe the photo instead.",
-          "hint": "Compare the same frame from two safe viewpoints. Do not try to measure true bedding dip from the photograph.",
+          "prompt": "Move a few steps along the walkway and describe how one V changes in appearance. Does the viewing angle affect the shape you see? You can also describe it using the photo.",
+          "hint": "Compare the same frame from two viewpoints. A photo angle is different from true bedding dip.",
           "explanation": "Your note separates the visible geometry from the effect of perspective. Field notes are recorded for review, not automatically graded.",
           "lesson": {
             "title": "A view can change a shape",
@@ -870,7 +870,7 @@
         {
           "type": "fieldnote",
           "title": "Make a field comparison",
-          "prompt": "From the safe paved viewing area, compare the straight trunk and the bent trunk. Record which part changes direction and sketch or describe its shape. If you estimate a trunk angle, label it a trunk angle, not bedding dip.",
+          "prompt": "Compare the straight trunk and the bent trunk. Record which part changes direction and sketch or describe its shape. If you estimate a trunk angle, label it a trunk angle, not bedding dip.",
           "hint": "Use the straight trunk as a visual reference. Keep off the planting bed.",
           "explanation": "Your observation records the actual object and keeps the geological model separate from it.",
           "lesson": {
@@ -923,7 +923,7 @@
         {
           "type": "field",
           "title": "Estimate a limb direction",
-          "prompt": "From a public viewing area well away from the pit and equipment, estimate one outer blue member’s angle to horizontal. Use a phone phone angle tool as a sighting guide, or the reference photo at the nearby safe stop. No climbing, contact with equipment, or approach to the pit is needed.",
+          "prompt": "Estimate one outer blue member’s angle to horizontal using the photo. You can use a phone angle tool as a sighting guide.",
           "inputs": [
             {
               "label": "Estimated slope angle",
@@ -1055,7 +1055,7 @@
         {
           "type": "field",
           "title": "Count the upright fins",
-          "prompt": "From an allowed walkway, find the row of three narrow grey fins near the middle of the facade. Count those fins, ignoring the large grey tower. Each fin has two long upright side edges. Keep entrances clear.",
+          "prompt": "Find the row of three narrow grey fins near the middle of the facade. Count those fins, ignoring the large grey tower. Each fin has two long upright side edges.",
           "inputs": [
             {
               "label": "Narrow fins counted",
@@ -1129,8 +1129,8 @@
         {
           "type": "fieldnote",
           "title": "Follow a set of traces",
-          "prompt": "If you can safely view the facade from an allowed walkway, describe two upright grey edges and whether they appear roughly parallel. Otherwise use the photo. Keep your observation separate from the geological model.",
-          "hint": "Describe the lines you see; you do not need to identify a rock type or enter the building.",
+          "prompt": "Describe two upright grey edges on the facade and whether they appear roughly parallel. Use the photo if needed. Keep your observation separate from the geological model.",
+          "hint": "Describe the lines you see. You do not need to identify a rock type.",
           "explanation": "Your field note records the repeated pattern without treating manufactured columns as natural rock.",
           "lesson": {
             "title": "A plane needs more than one line",
@@ -1182,7 +1182,7 @@
         {
           "type": "field",
           "title": "Map a short mound chain",
-          "prompt": "Stay on a safe public walkway away from the excavation and road. Count a short sequence of consecutive mounds; if they are hidden or have moved, use the photo while at the nearby safe stop. For our game map only, imagine the centres are 10 m apart.",
+          "prompt": "Count a short sequence of consecutive mounds in the photo. For our game map only, imagine the centres are 10 m apart.",
           "inputs": [
             {
               "label": "Mounds in your chosen sequence",
@@ -1241,7 +1241,7 @@
         {
           "type": "number",
           "title": "Read the tilt, not the compass",
-          "prompt": "The saved main tilt reading is 37°. How far is that from vertical (90°)? Use the saved reading; do not enter the excavation to remeasure.",
+          "prompt": "The saved main tilt reading is 37°. How far is that from vertical (90°)? Use the saved reading.",
           "answer": 53,
           "tolerance": 0,
           "unit": "degrees",
@@ -1297,7 +1297,7 @@
         {
           "type": "field",
           "title": "Estimate a tiny stack",
-          "prompt": "Stay on an allowed public path. Pick a short run of visible sheets, count them, and roughly estimate their combined thickness in millimetres. If the stack has moved or is not safely visible, use the reference photo for your estimate while at the nearby safe stop. Do not approach or touch the pile.",
+          "prompt": "Pick a short run of visible sheets in the photo, count them, and roughly estimate their combined thickness in millimetres.",
           "inputs": [
             {
               "label": "Sheets in your chosen run",
@@ -1377,8 +1377,8 @@
         {
           "type": "fieldnote",
           "title": "Follow two traces safely",
-          "prompt": "Use the photo, or an approved public viewpoint without approaching the pile. Describe one sheet edge near the top and one near the bottom. Do they look roughly parallel or differently oriented? Note that loose stacking and perspective can affect the appearance.",
-          "hint": "Do not enter the storage area or touch the pile. A photo-based comparison is sufficient here.",
+          "prompt": "Using the photo, describe one sheet edge near the top and one near the bottom. Do they look roughly parallel or differently oriented? Note that loose stacking and perspective can affect the appearance.",
+          "hint": "Compare the direction of the edges near the top and bottom of the photo.",
           "explanation": "Your note compares visible traces while avoiding an unsupported claim about geological folding or deposition.",
           "lesson": {
             "title": "Count and thickness differ",
