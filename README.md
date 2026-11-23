@@ -1,5 +1,9 @@
 # GeoQuest Roorkee
 
+Play: https://geoquest-roorkee.vercel.app
+
+Source: https://github.com/gylshaurya/geoquest-roorkee
+
 A phone-friendly field game across IIT Roorkee. Follow the winding discovery trail, open a photo checkpoint, check your location, and solve short observation tasks. Every answer includes a geology lesson. Eleven checkpoints include folds, layers, joints and other geological shape models.
 
 ## Run locally
@@ -26,3 +30,7 @@ Do not enter roads, drains, work areas, planted beds, electrical enclosures or r
 
 
 Leaflet is distributed under its BSD 2-Clause license. See `public/vendor/LICENSE`. Satellite and map credits remain visible in the game. Campus photographs were supplied for this educational project.
+
+## Browser checks
+
+All 11 levels were completed through the real controls in the local QA page with injected location fixes. Checks included wrong multiple-choice answers, wrong and corrected frame calculations, keyboard photo targets, field notes, rewards, journal entries and reload persistence. Phone layouts were checked at 320 and 390 px, plus desktop at 1280 px. Denied location access kept the start button locked. Actual GPS accuracy and safe access still depend on campus conditions and were not field-tested.
