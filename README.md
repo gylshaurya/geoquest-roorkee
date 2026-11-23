@@ -12,7 +12,7 @@ Requires Node.js 20 or newer. Run `npm ci`, then `npm run dev`. Open http://127.
 
 ## Playing
 
-Players choose any checkpoint, allow location access, and reach an allowed public viewing area within about 80 m of its pin. Readings use simple counts or rough angles. The game checks calculations against the readings entered. The first tower has 10 complete V frames and 20 sloping sides. Levels reveal geological names through multiple-choice questions, rather than titles.
+The suggested route starts at The Slanting Gate (original stage 4) and visits the nearest remaining pin at each step. Stable station IDs keep existing progress attached to the right photo when numbers change. Players allow location access, and reach an allowed public viewing area within about 80 m of its pin. Readings use simple counts or rough angles. The game checks calculations against the readings entered. The first tower has 10 complete V frames and 20 sloping sides. Levels reveal geological names through multiple-choice questions, rather than titles.
 
 Progress and field notes stay in the player's browser. No account or game backend is required. Location checks run only when requested. They are approximate checks, not secure attendance verification. Nothing runs in the background. The game does not store raw player coordinates. Map imagery is fetched from Esri.
 

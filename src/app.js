@@ -101,7 +101,7 @@ export async function createGame({ locate=defaultLocate, storage }={}) {
   try{saveProgress(storage,progress);}catch{toast('This browser could not save your progress. Keep this tab open for now.');}
   renderTrail();$('#missionStage').textContent='DISCOVERY COMPLETE';
   $('#missionBody').innerHTML=`<div class="reward-card"><div class="reward-mark" aria-hidden="true">✦</div><span class="eyebrow">YOU FOLLOWED THE EVIDENCE</span><h3>${esc(a.station.title)}</h3><div class="points-earned">+${record.xp} points</div><p>You made an observation, worked out a result, and learned something new.</p><div class="reward-lesson"><b>${esc(a.station.steps[0].lesson.title)}</b><p>${esc(a.station.steps[0].lesson.text)}</p></div></div><button id="backToTrail" class="primary full">Find my next stop</button><button id="seeJournal" class="quiet full">See my field journal</button>`;
-  $('#backToTrail').onclick=()=>$('#missionDialog').close();$('#seeJournal').onclick=()=>{$('#missionDialog').close();openJournal();};$('#missionDialog').scrollTop=0;
+  $('#backToTrail').onclick=()=>{const next=stations[stations.indexOf(a.station)+1];$('#missionDialog').close();if(next){map?.focus(next);const card=[...document.querySelectorAll('[data-station]')].find(el=>el.dataset.station===next.id);card?.scrollIntoView({block:'center',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});card?.focus({preventScroll:true});}};$('#seeJournal').onclick=()=>{$('#missionDialog').close();openJournal();};$('#missionDialog').scrollTop=0;
  }
  function openJournal(){
   const found=stations.filter(s=>progress[s.id]);

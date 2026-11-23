@@ -2,386 +2,6 @@
   "version": "1.0.0",
   "stations": [
     {
-      "id": "provided-20261124-photo-03",
-      "lat": 29.8636,
-      "lng": 77.8993,
-      "feature": "Chevron fold",
-      "kind": "Campus look-alike / analogue",
-      "notes": "The dark angular facade frames resemble the sharp hinges and straight limbs of a chevron fold. The building corner and camera perspective also influence the V-shaped appearance; this is architecture, not folded rock.",
-      "other": "",
-      "task": "",
-      "answerType": "auto",
-      "unit": "",
-      "safety": "View from an allowed pedestrian space at ground level. Keep entrances clear. Do not enter the building or climb to inspect the frames.",
-      "strike": null,
-      "dip": null,
-      "dipDirection": null,
-      "answer": null,
-      "tolerance": null,
-      "title": "The Zigzag Tower",
-      "image": "assets/station-01-0.jpg",
-      "story": "Find the repeating pattern hidden on this building.",
-      "steps": [
-        {
-          "type": "choice",
-          "title": "What does it remind you of?",
-          "prompt": "Which geological feature is the closest match for this model or shape?",
-          "options": [
-            "Chevron fold",
-            "A fault offset",
-            "Pillow lava",
-            "Flat bedding"
-          ],
-          "correct": 0,
-          "lesson": {
-            "title": "A fold with sharp corners",
-            "text": "A chevron fold has fairly straight sides that meet at sharp bends. Those sides are called limbs, and the bend is the hinge. The V frames are a shape model, not folded rock."
-          },
-          "id": "1-1"
-        },
-        {
-          "type": "field",
-          "title": "Count the zigzags on site",
-          "prompt": "From a safe public walkway, count the complete V frames on BOTH sides of the tower. Each V has two sloping sides. If a frame is hidden, use the photo to check your count.",
-          "inputs": [
-            {
-              "label": "Complete V frames counted",
-              "min": 1,
-              "max": 30,
-              "unit": "frames",
-              "integer": true,
-              "reference": 10,
-              "referenceTolerance": 1
-            }
-          ],
-          "operation": "multiply",
-          "formula": "Sloping sides = V frames × 2",
-          "resultLabel": "Total sloping sides",
-          "tolerance": 0.11,
-          "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
-          "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
-          "factor": 2,
-          "lesson": {
-            "title": "Two sides make one V",
-            "text": "Each V has two sloping sides, just like the two limbs around a fold hinge. Ten complete frames therefore have 20 sloping sides."
-          },
-          "id": "1-2"
-        },
-        {
-          "type": "hotspot",
-          "title": "Find the hinge look-alike",
-          "prompt": "Find the highest complete dark V-shaped frame to the RIGHT of the central projecting column. Tap its lowest corner .  the point of the V.",
-          "x": 58.5,
-          "y": 43.2,
-          "radius": 7,
-          "hint": "Start at the topmost dark horizontal frame on the right and follow its diagonal down to the corner.",
-          "explanation": "The corner plays the role of a sharp fold hinge in our model; the straighter sides resemble fold limbs.",
-          "lesson": {
-            "title": "Follow the hinge",
-            "text": "The hinge is where a layer changes direction most strongly. A line joining hinge points through a fold is called a fold axis."
-          },
-          "id": "1-3"
-        },
-        {
-          "type": "choice",
-          "title": "Choose the closest match",
-          "prompt": "Which pair of features makes this a useful chevron-fold look-alike?",
-          "options": [
-            "Straight-looking sides meeting at sharp corners",
-            "Rounded bubbles trapped inside rock",
-            "A single unbroken horizontal surface"
-          ],
-          "correct": 0,
-          "hint": "Focus on the shape of each V, not the building material.",
-          "explanation": "Sharp hinges and straighter limbs are the useful comparison. The building itself has not undergone geological folding.",
-          "lesson": {
-            "title": "Same pattern, different scale",
-            "text": "A fold can be a few centimetres wide or stretch across a mountain range. Geologists still compare its limbs and hinge."
-          },
-          "id": "1-4"
-        },
-        {
-          "type": "fieldnote",
-          "title": "Check it on campus",
-          "prompt": "Visit the pinned viewing area if allowed. Without blocking access, move a few steps along the walkway and describe how one V changes in appearance. Does the viewing angle affect the shape you see? If access is unavailable, record that and describe the photo instead.",
-          "hint": "Compare the same frame from two safe viewpoints. Do not try to measure true bedding dip from the photograph.",
-          "explanation": "Your note separates the visible geometry from the effect of perspective. Field notes are recorded for review, not automatically graded.",
-          "lesson": {
-            "title": "A view can change a shape",
-            "text": "A photo can make angles look larger or smaller. Real fold measurements need a known plane or line, not just a perspective view."
-          },
-          "id": "1-5"
-        }
-      ],
-      "featureLabel": "Chevron fold"
-    },
-    {
-      "id": "provided-20261124-photo-04",
-      "lat": 29.8635,
-      "lng": 77.899,
-      "feature": "Asymmetric fold",
-      "kind": "Campus look-alike / analogue",
-      "notes": "The curved tree trunk is a visual model for an uneven bend. It is not a geological fold, and the trunk does not expose a pair of rock-layer limbs.",
-      "other": "",
-      "task": "",
-      "answerType": "auto",
-      "unit": "",
-      "safety": "Observe from the allowed paved area. Do not step into planting beds, climb the tree, touch electrical or AC equipment, or obstruct access.",
-      "strike": null,
-      "dip": null,
-      "dipDirection": null,
-      "answer": null,
-      "tolerance": null,
-      "title": "The Crooked Trunk",
-      "image": "assets/station-02-0.jpg",
-      "story": "One trunk takes a very different path from the other.",
-      "steps": [
-        {
-          "type": "choice",
-          "title": "What does it remind you of?",
-          "prompt": "Which geological feature is the closest match for this model or shape?",
-          "options": [
-            "Concentric layers",
-            "A sill",
-            "A fault scarp",
-            "Asymmetric fold"
-          ],
-          "correct": 3,
-          "lesson": {
-            "title": "An uneven bend",
-            "text": "An asymmetric fold has limbs with different tilts. The curved trunk shows an uneven bend, but the tree grew this way rather than folding as rock."
-          },
-          "id": "2-1"
-        },
-        {
-          "type": "field",
-          "title": "Compare two directions",
-          "prompt": "From the paved viewing area, roughly estimate the angles to horizontal of the trunk just above and below the bend. You can use a phone phone angle tool as a sighting guide. These are apparent trunk directions in your view, not bedding dips.",
-          "inputs": [
-            {
-              "label": "Upper segment angle",
-              "min": 0,
-              "max": 90,
-              "unit": "degrees",
-              "integer": false
-            },
-            {
-              "label": "Lower segment angle",
-              "min": 0,
-              "max": 90,
-              "unit": "degrees",
-              "integer": false
-            }
-          ],
-          "operation": "difference",
-          "formula": "Direction difference = larger angle − smaller angle",
-          "resultLabel": "Difference in degrees",
-          "tolerance": 0.11,
-          "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
-          "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
-          "lesson": {
-            "title": "Compare the directions",
-            "text": "The difference between two directions helps describe a bend. Your trunk readings are estimates in your view, not bedding dips."
-          },
-          "id": "2-2"
-        },
-        {
-          "type": "hotspot",
-          "title": "Spot the turn",
-          "prompt": "Follow the curved trunk on the right. Tap the pronounced bend in its lower half, where it changes direction most clearly.",
-          "x": 71,
-          "y": 66,
-          "radius": 11,
-          "hint": "Look just above the foreground leaves, well below the branch junction.",
-          "explanation": "You located the strongest visible change in direction. That is the useful visual clue, rather than the tree’s bark texture.",
-          "lesson": {
-            "title": "The hinge zone",
-            "text": "A fold hinge is a region, not always a perfect point. Rounded folds change direction over a wider zone than sharp chevron folds."
-          },
-          "id": "2-3"
-        },
-        {
-          "type": "choice",
-          "title": "Compare the two sides",
-          "prompt": "Which observation fits the curved trunk in this photo?",
-          "options": [
-            "The parts above and below the bend have different directions.",
-            "It contains a visible fault cutting rock layers.",
-            "It shows two perfectly mirror-symmetric rock limbs."
-          ],
-          "correct": 0,
-          "hint": "Compare the path of the trunk just above and just below the turn.",
-          "explanation": "Different directions give us an asymmetry model. They do not turn a tree into a geological fold.",
-          "lesson": {
-            "title": "Tilt does not tell the whole story",
-            "text": "Fold shape and the ages of its layers are separate clues. You need more than a curved outline to reconstruct its history."
-          },
-          "id": "2-4"
-        },
-        {
-          "type": "number",
-          "title": "Try an uneven-fold mini-model",
-          "prompt": "A separate teaching model has one fold limb dipping 20° and the other dipping 60°. How much do the two dip angles differ? These are supplied model values, not measurements from this tree.",
-          "answer": 40,
-          "tolerance": 0,
-          "unit": "degrees",
-          "hint": "Subtract the smaller angle from the larger: 60 − 20.",
-          "explanation": "The difference is 40°. Unequal limb tilts help describe asymmetry in a real fold. We have not measured bedding dip from a trunk.",
-          "lesson": {
-            "title": "Describe before naming",
-            "text": "A useful field note starts with what you saw, such as two sides with different tilts. The geological name comes after the observation."
-          },
-          "id": "2-5"
-        },
-        {
-          "type": "fieldnote",
-          "title": "Make a field comparison",
-          "prompt": "From the safe paved viewing area, compare the straight trunk and the bent trunk. Record which part changes direction and sketch or describe its shape. If you estimate a trunk angle, label it a trunk angle, not bedding dip.",
-          "hint": "Use the straight trunk as a visual reference. Keep off the planting bed.",
-          "explanation": "Your observation records the actual object and keeps the geological model separate from it.",
-          "lesson": {
-            "title": "Describe before naming",
-            "text": "A useful field note starts with what you saw, such as two sides with different tilts. The geological name comes after the observation."
-          },
-          "id": "2-6"
-        }
-      ],
-      "featureLabel": "Asymmetric fold"
-    },
-    {
-      "id": "provided-20261124-photo-05",
-      "lat": 29.862,
-      "lng": 77.8945,
-      "feature": "Bedding and thin layers",
-      "kind": "Campus look-alike / analogue",
-      "notes": "A stack of thin manufactured sheets resembles layered material. Individual sheet edges and gaps are visible. Depositional history, natural bed thickness and true strike/dip cannot be determined from this pile.",
-      "other": "",
-      "task": "",
-      "answerType": "auto",
-      "unit": "",
-      "safety": "The blue barrier and material pile may indicate a work or storage area. Do not approach, touch or move the stack, cross a barrier or enter a work area. Use an approved public viewing point; otherwise play from the photo.",
-      "strike": null,
-      "dip": null,
-      "dipDirection": null,
-      "answer": null,
-      "tolerance": null,
-      "title": "The Sheet Stack",
-      "image": "assets/station-03-0.jpg",
-      "story": "A stack of sheets has a story hidden in its edges.",
-      "steps": [
-        {
-          "type": "choice",
-          "title": "What does it remind you of?",
-          "prompt": "Which geological feature is the closest match for this model or shape?",
-          "options": [
-            "A dike",
-            "Columnar joints",
-            "Bedding and thin layers",
-            "Pillow lava"
-          ],
-          "correct": 2,
-          "lesson": {
-            "title": "Layers tell a story",
-            "text": "Sediment can settle in layers over time. Thicker units are often called beds, while very thin layers are called laminations. This sheet pile is only a shape model."
-          },
-          "id": "3-1"
-        },
-        {
-          "type": "field",
-          "title": "Estimate a tiny stack",
-          "prompt": "Stay on an allowed public path. Pick a short run of visible sheets, count them, and roughly estimate their combined thickness in millimetres. If the stack has moved or is not safely visible, use the reference photo for your estimate while at the nearby safe stop. Do not approach or touch the pile.",
-          "inputs": [
-            {
-              "label": "Sheets in your chosen run",
-              "min": 3,
-              "max": 10,
-              "unit": "sheets",
-              "integer": true
-            },
-            {
-              "label": "Estimated combined thickness",
-              "min": 1,
-              "max": 200,
-              "unit": "mm",
-              "integer": false
-            }
-          ],
-          "operation": "average",
-          "formula": "Average sheet thickness = combined thickness ÷ sheets counted. Round to one decimal place.",
-          "resultLabel": "Average thickness in mm",
-          "tolerance": 0.11,
-          "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
-          "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
-          "lesson": {
-            "title": "Average thickness",
-            "text": "Dividing a total thickness by the number of layers gives an average. Real layer thickness is measured across the layers, not along them."
-          },
-          "id": "3-2"
-        },
-        {
-          "type": "hotspot",
-          "title": "Find a layer trace",
-          "prompt": "Tap the dense set of thin, roughly horizontal sheet edges in the LEFT half of the stack, about halfway down the photograph.",
-          "x": 24,
-          "y": 53,
-          "radius": 16,
-          "hint": "Ignore the loose hanging strips. Look for many closely spaced sheet edges running left to right.",
-          "explanation": "These edges provide a visual comparison for repeated thin layers. A hanging strip is a different kind of feature.",
-          "lesson": {
-            "title": "Trace one layer",
-            "text": "A layer trace is the line you see where a layer meets a surface. Following the same trace helps connect observations at different places."
-          },
-          "id": "3-3"
-        },
-        {
-          "type": "choice",
-          "title": "Separate the clue from the clutter",
-          "prompt": "Which observation makes the stack useful as a layering model?",
-          "options": [
-            "Many thin sheets lie one above another.",
-            "The fence gives the age of every layer.",
-            "Every gap proves a geological fault."
-          ],
-          "correct": 0,
-          "hint": "Describe the repeated geometry that is actually visible.",
-          "explanation": "Repeated sheets are visible. The fence and gaps do not establish an ancient environment or fault movement.",
-          "lesson": {
-            "title": "Bedding is a useful reference",
-            "text": "Geologists compare the directions of beds to look for folding or tilting. Loose sheets can tilt too, but they do not prove a natural fold."
-          },
-          "id": "3-4"
-        },
-        {
-          "type": "number",
-          "title": "Build a tiny layer model",
-          "prompt": "For a separate model, imagine 12 sheets, each 2 mm thick, with no gaps. What is their combined thickness? These values are supplied for the puzzle, not measured from the photo.",
-          "answer": 24,
-          "tolerance": 0,
-          "unit": "mm",
-          "hint": "Multiply the sheet count by one sheet’s thickness: 12 × 2.",
-          "explanation": "The total is 24 mm. This simple calculation shows why layer thickness and layer count are different observations.",
-          "lesson": {
-            "title": "Count and thickness differ",
-            "text": "Twelve thin layers can be thinner overall than one thick bed. Recording both count and thickness gives a clearer description."
-          },
-          "id": "3-5"
-        },
-        {
-          "type": "fieldnote",
-          "title": "Follow two traces safely",
-          "prompt": "Use the photo, or an approved public viewpoint without approaching the pile. Describe one sheet edge near the top and one near the bottom. Do they look roughly parallel or differently oriented? Note that loose stacking and perspective can affect the appearance.",
-          "hint": "Do not enter the storage area or touch the pile. A photo-based comparison is sufficient here.",
-          "explanation": "Your note compares visible traces while avoiding an unsupported claim about geological folding or deposition.",
-          "lesson": {
-            "title": "Count and thickness differ",
-            "text": "Twelve thin layers can be thinner overall than one thick bed. Recording both count and thickness gives a clearer description."
-          },
-          "id": "3-6"
-        }
-      ],
-      "featureLabel": "Bedding and thin layers"
-    },
-    {
       "id": "0879d4d8-b13b-4f7c-9a11-2e3039760f06",
       "lat": 29.868888,
       "lng": 77.89577,
@@ -650,6 +270,121 @@
       "featureLabel": "Pillow lava shapes"
     },
     {
+      "id": "provided-20261124-additional-03",
+      "lat": 29.8683577,
+      "lng": 77.8966467,
+      "feature": "Rift valley shape",
+      "kind": "Campus look-alike / analogue",
+      "notes": "A narrow, lower channel lies between higher edges. This is a man-made drain, useful as a simple rift-valley shape model. No lateral displacement or bounding geological faults are demonstrated.",
+      "other": "Supplied GPS: latitude 29.8683577, longitude 77.8966467; altitude 280.5104507 m as displayed (GPS estimate; vertical datum and accuracy unknown). Original screenshot label was Transform fault; revised to a rift-valley shape model at the user’s request.",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "Use the photo from a nearby safe public viewing area because an open drain, pipe and uneven edges are visible. Do not approach the edge, step across, enter the drain or use the pipe as support.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "title": "The Hidden Channel",
+      "image": "assets/station-09-0.jpg",
+      "story": "Look for the low strip between two higher sides.",
+      "steps": [
+        {
+          "type": "choice",
+          "title": "What does it remind you of?",
+          "prompt": "Which geological feature is the closest match for this model or shape?",
+          "options": [
+            "Rift valley shape",
+            "A volcanic arc",
+            "An arch-shaped fold",
+            "Columnar joints"
+          ],
+          "correct": 0,
+          "lesson": {
+            "title": "A low middle between higher sides",
+            "text": "A rift valley is a lowered region linked to stretching and faulting. This drain copies the low-middle shape only; it does not prove tectonic movement."
+          },
+          "id": "9-1"
+        },
+        {
+          "type": "field",
+          "title": "Find the two high sides",
+          "prompt": "Stay on a safe public walkway away from the drain. Identify the higher side on the left and the higher side on the right of the low strip; use the reference photo at the nearby stop if you cannot see safely. On our game map, assign 10 m from the centre to each side.",
+          "inputs": [
+            {
+              "label": "Higher sides bordering the low strip",
+              "min": 2,
+              "max": 2,
+              "unit": "sides",
+              "integer": true
+            }
+          ],
+          "operation": "multiply",
+          "formula": "Model cross-valley span = sides counted × 10 m",
+          "resultLabel": "Model span in metres",
+          "tolerance": 0.11,
+          "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+          "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
+          "factor": 10,
+          "lesson": {
+            "title": "Relief is a difference",
+            "text": "Relief compares the height of one part of a landscape with another. A valley floor is lower than its sides, even if all of them lie above sea level."
+          },
+          "id": "9-2"
+        },
+        {
+          "type": "hotspot",
+          "title": "Find the low ground",
+          "prompt": "Tap the floor of the narrow channel in the lower half of the photo, between the two higher edges.",
+          "x": 70,
+          "y": 76,
+          "radius": 16,
+          "hint": "Look inside the channel, below the pipe. Do not select the top of the white wall.",
+          "explanation": "The lower strip is the useful shape comparison. The actual feature is an open drain and is not a place to enter.",
+          "lesson": {
+            "title": "A normal fault can lower a block",
+            "text": "In a normal fault, one side moves down relative to the other as the crust stretches. Several faults can help form a rift valley."
+          },
+          "id": "9-3"
+        },
+        {
+          "type": "choice",
+          "title": "Choose the simplest model",
+          "prompt": "Which description best matches what is visible?",
+          "options": [
+            "A low strip between higher sides, like a miniature valley",
+            "Two sides sliding past each other with a proven offset",
+            "A chain of volcanic cones"
+          ],
+          "correct": 0,
+          "hint": "The photograph clearly shows a depression. It does not show sideways movement.",
+          "explanation": "A rift-valley shape is a better beginner model here than a transform fault. Geological faulting itself is not established.",
+          "lesson": {
+            "title": "A valley is not always a rift",
+            "text": "Water erosion, ice and other processes also make valleys. Fault evidence is needed before calling a real valley a tectonic rift."
+          },
+          "id": "9-4"
+        },
+        {
+          "type": "number",
+          "title": "Lower the model block",
+          "prompt": "In a separate model, both sides stay at height 10 cm and the middle block drops to 7 cm. How much lower is the middle? These values are supplied for the puzzle, not measured from the drain.",
+          "answer": 3,
+          "tolerance": 0,
+          "unit": "cm",
+          "hint": "Subtract the middle height from the side height: 10 − 7.",
+          "explanation": "The central block is 3 cm lower. This illustrates relative relief without asking you to measure an unsafe drain.",
+          "lesson": {
+            "title": "A valley is not always a rift",
+            "text": "Water erosion, ice and other processes also make valleys. Fault evidence is needed before calling a real valley a tectonic rift."
+          },
+          "id": "9-5"
+        }
+      ],
+      "featureLabel": "Rift valley shape"
+    },
+    {
       "id": "7fd21048-ac88-42f5-9c56-300e942b8f72",
       "lat": 29.868407,
       "lng": 77.896748,
@@ -789,119 +524,363 @@
       "featureLabel": "Dike and sill"
     },
     {
-      "id": "provided-20261124-additional-01",
-      "lat": 29.862257,
-      "lng": 77.895225,
-      "feature": "Volcanic arc",
+      "id": "provided-20261124-additional-04",
+      "lat": 29.8662423,
+      "lng": 77.9002154,
+      "feature": "Concentric layers",
       "kind": "Campus look-alike / analogue",
-      "notes": "Intended feature: volcanic arc. The excavated mounds can stand in for a chain of volcanic centres in a teaching model, but the photo does not establish a curved arc, volcanic rocks or subduction.",
-      "other": "Screenshot: main tilt 37°; second orientation box 209°; small compass dial 28°. The bearing convention (dip azimuth or RHR strike) and exact measured surface are not shown. Do not use 28° as dip. The station location was supplied in your project export.",
+      "notes": "Nested planting bands create a simple map-view model for concentric layer boundaries. Their pattern alone cannot distinguish a geological dome from a basin; no rock ages or bedding dips are supplied.",
+      "other": "Supplied GPS: latitude 29.8662423, longitude 77.9002154; altitude 280.3909281 m as displayed (GPS estimate; datum and accuracy unknown). The clean photograph and its matching location screenshot describe the same garden, so it is added once.",
       "task": "",
       "answerType": "auto",
       "unit": "",
-      "safety": "Stay on a safe public walkway. Excavation, loose earth, an open trench and traffic are visible. Do not approach or enter the work area, stand in the road, or place a physical clue there.",
+      "safety": "Stay on a safe public walkway. This planting island borders roads; do not cross traffic to reach it, enter the beds or handle roadside/electrical installations. Use the supplied photo.",
       "strike": null,
-      "dip": 37,
+      "dip": null,
       "dipDirection": null,
       "answer": null,
       "tolerance": null,
-      "title": "The Roadside Peaks",
-      "image": "assets/station-07-0.jpg",
-      "story": "Imagine these roadside mounds as a tiny landscape.",
+      "title": "The Garden Maze",
+      "image": "assets/station-10-0.jpg",
+      "story": "Follow the bands of colour around the green centre.",
       "steps": [
         {
           "type": "choice",
           "title": "What does it remind you of?",
-          "prompt": "If the mounds stand in for volcanoes, which larger feature could this chain represent?",
+          "prompt": "Which geological feature is the closest match for this model or shape?",
           "options": [
-            "Columnar joints",
-            "An unconformity",
-            "Volcanic arc",
-            "A sill"
+            "A dike",
+            "A straight joint",
+            "Pillow lava",
+            "Concentric layers"
           ],
-          "correct": 2,
+          "correct": 3,
           "lesson": {
-            "title": "A chain above a sinking plate",
-            "text": "A volcanic arc is a chain of volcanoes linked to subduction, where one plate moves beneath another. These soil mounds stand in for volcanic centres in our model."
+            "title": "A map made of nested bands",
+            "text": "Rock layers can appear as nested bands on a map. The garden shows that pattern clearly. The plants are standing in for different units."
           },
-          "id": "7-1"
+          "id": "10-1"
         },
         {
           "type": "field",
-          "title": "Map a short mound chain",
-          "prompt": "Stay on a safe public walkway away from the excavation and road. Count a short sequence of consecutive mounds; if they are hidden or have moved, use the photo while at the nearby safe stop. For our game map only, imagine the centres are 10 m apart.",
+          "title": "Read the garden bands",
+          "prompt": "From an allowed pavement, count the nested planting zones from the green centre outward. Do not cross traffic or enter the island. Use the reference photo at the nearby stop if needed. For our miniature map, assign each zone a width of 2 m.",
           "inputs": [
             {
-              "label": "Mounds in your chosen sequence",
-              "min": 2,
-              "max": 8,
-              "unit": "mounds",
+              "label": "Planting zones counted",
+              "min": 1,
+              "max": 20,
+              "unit": "zones",
               "integer": true
             }
           ],
-          "operation": "spacing",
-          "formula": "Model distance from first to last = (mounds counted − 1) × 10 m",
-          "resultLabel": "Model first-to-last distance in metres",
+          "operation": "multiply",
+          "formula": "Model centre-to-edge distance = zones counted × 2 m",
+          "resultLabel": "Model distance in metres",
           "tolerance": 0.11,
           "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
           "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
-          "factor": 10,
+          "factor": 2,
           "lesson": {
-            "title": "Count spaces, not just points",
-            "text": "Four centres have three spaces between the first and last. That is why the model distance uses one fewer space than the number of mounds."
+            "title": "Map distance uses a scale",
+            "text": "A model width turns a count of bands into a map distance. The two metres per band used here is a game value, not a survey of the garden."
           },
-          "id": "7-2"
+          "id": "10-2"
         },
         {
           "type": "hotspot",
-          "title": "Find the miniature chain",
-          "prompt": "Tap the chain of raised earth beside the road. In our teaching model, the mounds stand in for volcanic centres.",
-          "x": 45,
-          "y": 74,
+          "title": "Find the inner zone",
+          "prompt": "Tap the broad green planted area enclosed by the inner hedge.",
+          "x": 51,
+          "y": 46,
           "radius": 15,
-          "hint": "Look along the loose-earth ridge between the road and the dark excavated trench.",
-          "explanation": "The raised mounds provide the model. The trench and road are real hazards; you do not need to go there.",
+          "hint": "Look for the wide green centre, inside the thin yellow-green border.",
+          "explanation": "You found the inner zone. The different planting bands can stand in for different layers on a teaching map.",
           "lesson": {
-            "title": "Not every volcano belongs to an arc",
-            "text": "Some volcanoes form above hot spots or at spreading plate boundaries. A line of volcanoes needs more context before it is called an arc."
+            "title": "Follow a boundary",
+            "text": "A contact is a boundary between rock units. On a geological map, tracing contacts helps show how units fit together."
           },
-          "id": "7-3"
+          "id": "10-3"
         },
         {
           "type": "choice",
-          "title": "Give the chain a geological story",
-          "prompt": "In our teaching model, what plate process would explain a real volcanic arc?",
+          "title": "Read the pattern",
+          "prompt": "Which simple pattern do the planting bands make?",
           "options": [
-            "One plate descends beneath another, helping magma form.",
-            "Two plates slide past each other.",
-            "Two plates move apart without subduction."
+            "Nested bands, with one zone enclosed by another",
+            "A single straight crack through every layer",
+            "Two layers sliding horizontally past each other"
           ],
           "correct": 0,
-          "hint": "A volcanic arc is associated with a plate moving down beneath another plate.",
-          "explanation": "That process is subduction. It is supplied geological context, not something demonstrated by this excavation.",
+          "hint": "Follow a planting boundary around the green centre.",
+          "explanation": "The enclosed, nested bands are visible. We do not need to assign a complicated geological name to enjoy that map pattern.",
           "lesson": {
-            "title": "Subduction helps magma form",
-            "text": "Water released from a sinking plate helps melting in the mantle above it. Magma can rise from there towards the surface."
+            "title": "Rings do not give the full answer",
+            "text": "Both domes and basins can make ring-like map patterns. Dip directions and layer ages help tell them apart."
           },
-          "id": "7-4"
+          "id": "10-4"
+        },
+        {
+          "type": "fieldnote",
+          "title": "Sketch a tiny geological map",
+          "prompt": "Using the photo, sketch or describe the inner green zone and two surrounding boundaries. Give each zone a different colour or letter. Do not walk into the traffic island.",
+          "hint": "A simple labelled drawing is enough. The outer curb is a road edge, not automatically another geological layer.",
+          "explanation": "Your field-journal entry turns a familiar campus pattern into a simple map. The app records this observation without claiming that the garden is real rock strata.",
+          "lesson": {
+            "title": "Rings do not give the full answer",
+            "text": "Both domes and basins can make ring-like map patterns. Dip directions and layer ages help tell them apart."
+          },
+          "id": "10-5"
+        }
+      ],
+      "featureLabel": "Concentric layers"
+    },
+    {
+      "id": "provided-20261124-photo-03",
+      "lat": 29.8636,
+      "lng": 77.8993,
+      "feature": "Chevron fold",
+      "kind": "Campus look-alike / analogue",
+      "notes": "The dark angular facade frames resemble the sharp hinges and straight limbs of a chevron fold. The building corner and camera perspective also influence the V-shaped appearance; this is architecture, not folded rock.",
+      "other": "",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "View from an allowed pedestrian space at ground level. Keep entrances clear. Do not enter the building or climb to inspect the frames.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "title": "The Zigzag Tower",
+      "image": "assets/station-01-0.jpg",
+      "story": "Find the repeating pattern hidden on this building.",
+      "steps": [
+        {
+          "type": "choice",
+          "title": "What does it remind you of?",
+          "prompt": "Which geological feature is the closest match for this model or shape?",
+          "options": [
+            "Chevron fold",
+            "A fault offset",
+            "Pillow lava",
+            "Flat bedding"
+          ],
+          "correct": 0,
+          "lesson": {
+            "title": "A fold with sharp corners",
+            "text": "A chevron fold has fairly straight sides that meet at sharp bends. Those sides are called limbs, and the bend is the hinge. The V frames are a shape model, not folded rock."
+          },
+          "id": "1-1"
+        },
+        {
+          "type": "field",
+          "title": "Count the zigzags on site",
+          "prompt": "From a safe public walkway, count the complete V frames on BOTH sides of the tower. Each V has two sloping sides. If a frame is hidden, use the photo to check your count.",
+          "inputs": [
+            {
+              "label": "Complete V frames counted",
+              "min": 1,
+              "max": 30,
+              "unit": "frames",
+              "integer": true,
+              "reference": 10,
+              "referenceTolerance": 1
+            }
+          ],
+          "operation": "multiply",
+          "formula": "Sloping sides = V frames × 2",
+          "resultLabel": "Total sloping sides",
+          "tolerance": 0.11,
+          "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+          "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
+          "factor": 2,
+          "lesson": {
+            "title": "Two sides make one V",
+            "text": "Each V has two sloping sides, just like the two limbs around a fold hinge. Ten complete frames therefore have 20 sloping sides."
+          },
+          "id": "1-2"
+        },
+        {
+          "type": "hotspot",
+          "title": "Find the hinge look-alike",
+          "prompt": "Find the highest complete dark V-shaped frame to the RIGHT of the central projecting column. Tap its lowest corner .  the point of the V.",
+          "x": 58.5,
+          "y": 43.2,
+          "radius": 7,
+          "hint": "Start at the topmost dark horizontal frame on the right and follow its diagonal down to the corner.",
+          "explanation": "The corner plays the role of a sharp fold hinge in our model; the straighter sides resemble fold limbs.",
+          "lesson": {
+            "title": "Follow the hinge",
+            "text": "The hinge is where a layer changes direction most strongly. A line joining hinge points through a fold is called a fold axis."
+          },
+          "id": "1-3"
+        },
+        {
+          "type": "choice",
+          "title": "Choose the closest match",
+          "prompt": "Which pair of features makes this a useful chevron-fold look-alike?",
+          "options": [
+            "Straight-looking sides meeting at sharp corners",
+            "Rounded bubbles trapped inside rock",
+            "A single unbroken horizontal surface"
+          ],
+          "correct": 0,
+          "hint": "Focus on the shape of each V, not the building material.",
+          "explanation": "Sharp hinges and straighter limbs are the useful comparison. The building itself has not undergone geological folding.",
+          "lesson": {
+            "title": "Same pattern, different scale",
+            "text": "A fold can be a few centimetres wide or stretch across a mountain range. Geologists still compare its limbs and hinge."
+          },
+          "id": "1-4"
+        },
+        {
+          "type": "fieldnote",
+          "title": "Check it on campus",
+          "prompt": "Visit the pinned viewing area if allowed. Without blocking access, move a few steps along the walkway and describe how one V changes in appearance. Does the viewing angle affect the shape you see? If access is unavailable, record that and describe the photo instead.",
+          "hint": "Compare the same frame from two safe viewpoints. Do not try to measure true bedding dip from the photograph.",
+          "explanation": "Your note separates the visible geometry from the effect of perspective. Field notes are recorded for review, not automatically graded.",
+          "lesson": {
+            "title": "A view can change a shape",
+            "text": "A photo can make angles look larger or smaller. Real fold measurements need a known plane or line, not just a perspective view."
+          },
+          "id": "1-5"
+        }
+      ],
+      "featureLabel": "Chevron fold"
+    },
+    {
+      "id": "provided-20261124-photo-04",
+      "lat": 29.8635,
+      "lng": 77.899,
+      "feature": "Asymmetric fold",
+      "kind": "Campus look-alike / analogue",
+      "notes": "The curved tree trunk is a visual model for an uneven bend. It is not a geological fold, and the trunk does not expose a pair of rock-layer limbs.",
+      "other": "",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "Observe from the allowed paved area. Do not step into planting beds, climb the tree, touch electrical or AC equipment, or obstruct access.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "title": "The Crooked Trunk",
+      "image": "assets/station-02-0.jpg",
+      "story": "One trunk takes a very different path from the other.",
+      "steps": [
+        {
+          "type": "choice",
+          "title": "What does it remind you of?",
+          "prompt": "Which geological feature is the closest match for this model or shape?",
+          "options": [
+            "Concentric layers",
+            "A sill",
+            "A fault scarp",
+            "Asymmetric fold"
+          ],
+          "correct": 3,
+          "lesson": {
+            "title": "An uneven bend",
+            "text": "An asymmetric fold has limbs with different tilts. The curved trunk shows an uneven bend, but the tree grew this way rather than folding as rock."
+          },
+          "id": "2-1"
+        },
+        {
+          "type": "field",
+          "title": "Compare two directions",
+          "prompt": "From the paved viewing area, roughly estimate the angles to horizontal of the trunk just above and below the bend. You can use a phone phone angle tool as a sighting guide. These are apparent trunk directions in your view, not bedding dips.",
+          "inputs": [
+            {
+              "label": "Upper segment angle",
+              "min": 0,
+              "max": 90,
+              "unit": "degrees",
+              "integer": false
+            },
+            {
+              "label": "Lower segment angle",
+              "min": 0,
+              "max": 90,
+              "unit": "degrees",
+              "integer": false
+            }
+          ],
+          "operation": "difference",
+          "formula": "Direction difference = larger angle − smaller angle",
+          "resultLabel": "Difference in degrees",
+          "tolerance": 0.11,
+          "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+          "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
+          "lesson": {
+            "title": "Compare the directions",
+            "text": "The difference between two directions helps describe a bend. Your trunk readings are estimates in your view, not bedding dips."
+          },
+          "id": "2-2"
+        },
+        {
+          "type": "hotspot",
+          "title": "Spot the turn",
+          "prompt": "Follow the curved trunk on the right. Tap the pronounced bend in its lower half, where it changes direction most clearly.",
+          "x": 71,
+          "y": 66,
+          "radius": 11,
+          "hint": "Look just above the foreground leaves, well below the branch junction.",
+          "explanation": "You located the strongest visible change in direction. That is the useful visual clue, rather than the tree’s bark texture.",
+          "lesson": {
+            "title": "The hinge zone",
+            "text": "A fold hinge is a region, not always a perfect point. Rounded folds change direction over a wider zone than sharp chevron folds."
+          },
+          "id": "2-3"
+        },
+        {
+          "type": "choice",
+          "title": "Compare the two sides",
+          "prompt": "Which observation fits the curved trunk in this photo?",
+          "options": [
+            "The parts above and below the bend have different directions.",
+            "It contains a visible fault cutting rock layers.",
+            "It shows two perfectly mirror-symmetric rock limbs."
+          ],
+          "correct": 0,
+          "hint": "Compare the path of the trunk just above and just below the turn.",
+          "explanation": "Different directions give us an asymmetry model. They do not turn a tree into a geological fold.",
+          "lesson": {
+            "title": "Tilt does not tell the whole story",
+            "text": "Fold shape and the ages of its layers are separate clues. You need more than a curved outline to reconstruct its history."
+          },
+          "id": "2-4"
         },
         {
           "type": "number",
-          "title": "Read the tilt, not the compass",
-          "prompt": "The saved main tilt reading is 37°. How far is that from vertical (90°)? Use the saved reading; do not enter the excavation to remeasure.",
-          "answer": 53,
+          "title": "Try an uneven-fold mini-model",
+          "prompt": "A separate teaching model has one fold limb dipping 20° and the other dipping 60°. How much do the two dip angles differ? These are supplied model values, not measurements from this tree.",
+          "answer": 40,
           "tolerance": 0,
           "unit": "degrees",
-          "hint": "Subtract the tilt from 90: 90 − 37.",
-          "explanation": "The result is 53°. The small 28° dial is a compass reading, not the main tilt. The 209° bearing is retained without guessing its angle convention.",
+          "hint": "Subtract the smaller angle from the larger: 60 − 20.",
+          "explanation": "The difference is 40°. Unequal limb tilts help describe asymmetry in a real fold. We have not measured bedding dip from a trunk.",
           "lesson": {
-            "title": "Separate compass and tilt",
-            "text": "A compass bearing describes a direction around the horizon. An tilt describes tilt. The two readings answer different questions."
+            "title": "Describe before naming",
+            "text": "A useful field note starts with what you saw, such as two sides with different tilts. The geological name comes after the observation."
           },
-          "id": "7-5"
+          "id": "2-5"
+        },
+        {
+          "type": "fieldnote",
+          "title": "Make a field comparison",
+          "prompt": "From the safe paved viewing area, compare the straight trunk and the bent trunk. Record which part changes direction and sketch or describe its shape. If you estimate a trunk angle, label it a trunk angle, not bedding dip.",
+          "hint": "Use the straight trunk as a visual reference. Keep off the planting bed.",
+          "explanation": "Your observation records the actual object and keeps the geological model separate from it.",
+          "lesson": {
+            "title": "Describe before naming",
+            "text": "A useful field note starts with what you saw, such as two sides with different tilts. The geological name comes after the observation."
+          },
+          "id": "2-6"
         }
       ],
-      "featureLabel": "Volcanic arc"
+      "featureLabel": "Asymmetric fold"
     },
     {
       "id": "provided-20261124-additional-02",
@@ -1036,233 +1015,6 @@
       "featureLabel": "Arch-shaped fold"
     },
     {
-      "id": "provided-20261124-additional-03",
-      "lat": 29.8683577,
-      "lng": 77.8966467,
-      "feature": "Rift valley shape",
-      "kind": "Campus look-alike / analogue",
-      "notes": "A narrow, lower channel lies between higher edges. This is a man-made drain, useful as a simple rift-valley shape model. No lateral displacement or bounding geological faults are demonstrated.",
-      "other": "Supplied GPS: latitude 29.8683577, longitude 77.8966467; altitude 280.5104507 m as displayed (GPS estimate; vertical datum and accuracy unknown). Original screenshot label was Transform fault; revised to a rift-valley shape model at the user’s request.",
-      "task": "",
-      "answerType": "auto",
-      "unit": "",
-      "safety": "Use the photo from a nearby safe public viewing area because an open drain, pipe and uneven edges are visible. Do not approach the edge, step across, enter the drain or use the pipe as support.",
-      "strike": null,
-      "dip": null,
-      "dipDirection": null,
-      "answer": null,
-      "tolerance": null,
-      "title": "The Hidden Channel",
-      "image": "assets/station-09-0.jpg",
-      "story": "Look for the low strip between two higher sides.",
-      "steps": [
-        {
-          "type": "choice",
-          "title": "What does it remind you of?",
-          "prompt": "Which geological feature is the closest match for this model or shape?",
-          "options": [
-            "Rift valley shape",
-            "A volcanic arc",
-            "An arch-shaped fold",
-            "Columnar joints"
-          ],
-          "correct": 0,
-          "lesson": {
-            "title": "A low middle between higher sides",
-            "text": "A rift valley is a lowered region linked to stretching and faulting. This drain copies the low-middle shape only; it does not prove tectonic movement."
-          },
-          "id": "9-1"
-        },
-        {
-          "type": "field",
-          "title": "Find the two high sides",
-          "prompt": "Stay on a safe public walkway away from the drain. Identify the higher side on the left and the higher side on the right of the low strip; use the reference photo at the nearby stop if you cannot see safely. On our game map, assign 10 m from the centre to each side.",
-          "inputs": [
-            {
-              "label": "Higher sides bordering the low strip",
-              "min": 2,
-              "max": 2,
-              "unit": "sides",
-              "integer": true
-            }
-          ],
-          "operation": "multiply",
-          "formula": "Model cross-valley span = sides counted × 10 m",
-          "resultLabel": "Model span in metres",
-          "tolerance": 0.11,
-          "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
-          "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
-          "factor": 10,
-          "lesson": {
-            "title": "Relief is a difference",
-            "text": "Relief compares the height of one part of a landscape with another. A valley floor is lower than its sides, even if all of them lie above sea level."
-          },
-          "id": "9-2"
-        },
-        {
-          "type": "hotspot",
-          "title": "Find the low ground",
-          "prompt": "Tap the floor of the narrow channel in the lower half of the photo, between the two higher edges.",
-          "x": 70,
-          "y": 76,
-          "radius": 16,
-          "hint": "Look inside the channel, below the pipe. Do not select the top of the white wall.",
-          "explanation": "The lower strip is the useful shape comparison. The actual feature is an open drain and is not a place to enter.",
-          "lesson": {
-            "title": "A normal fault can lower a block",
-            "text": "In a normal fault, one side moves down relative to the other as the crust stretches. Several faults can help form a rift valley."
-          },
-          "id": "9-3"
-        },
-        {
-          "type": "choice",
-          "title": "Choose the simplest model",
-          "prompt": "Which description best matches what is visible?",
-          "options": [
-            "A low strip between higher sides, like a miniature valley",
-            "Two sides sliding past each other with a proven offset",
-            "A chain of volcanic cones"
-          ],
-          "correct": 0,
-          "hint": "The photograph clearly shows a depression. It does not show sideways movement.",
-          "explanation": "A rift-valley shape is a better beginner model here than a transform fault. Geological faulting itself is not established.",
-          "lesson": {
-            "title": "A valley is not always a rift",
-            "text": "Water erosion, ice and other processes also make valleys. Fault evidence is needed before calling a real valley a tectonic rift."
-          },
-          "id": "9-4"
-        },
-        {
-          "type": "number",
-          "title": "Lower the model block",
-          "prompt": "In a separate model, both sides stay at height 10 cm and the middle block drops to 7 cm. How much lower is the middle? These values are supplied for the puzzle, not measured from the drain.",
-          "answer": 3,
-          "tolerance": 0,
-          "unit": "cm",
-          "hint": "Subtract the middle height from the side height: 10 − 7.",
-          "explanation": "The central block is 3 cm lower. This illustrates relative relief without asking you to measure an unsafe drain.",
-          "lesson": {
-            "title": "A valley is not always a rift",
-            "text": "Water erosion, ice and other processes also make valleys. Fault evidence is needed before calling a real valley a tectonic rift."
-          },
-          "id": "9-5"
-        }
-      ],
-      "featureLabel": "Rift valley shape"
-    },
-    {
-      "id": "provided-20261124-additional-04",
-      "lat": 29.8662423,
-      "lng": 77.9002154,
-      "feature": "Concentric layers",
-      "kind": "Campus look-alike / analogue",
-      "notes": "Nested planting bands create a simple map-view model for concentric layer boundaries. Their pattern alone cannot distinguish a geological dome from a basin; no rock ages or bedding dips are supplied.",
-      "other": "Supplied GPS: latitude 29.8662423, longitude 77.9002154; altitude 280.3909281 m as displayed (GPS estimate; datum and accuracy unknown). The clean photograph and its matching location screenshot describe the same garden, so it is added once.",
-      "task": "",
-      "answerType": "auto",
-      "unit": "",
-      "safety": "Stay on a safe public walkway. This planting island borders roads; do not cross traffic to reach it, enter the beds or handle roadside/electrical installations. Use the supplied photo.",
-      "strike": null,
-      "dip": null,
-      "dipDirection": null,
-      "answer": null,
-      "tolerance": null,
-      "title": "The Garden Maze",
-      "image": "assets/station-10-0.jpg",
-      "story": "Follow the bands of colour around the green centre.",
-      "steps": [
-        {
-          "type": "choice",
-          "title": "What does it remind you of?",
-          "prompt": "Which geological feature is the closest match for this model or shape?",
-          "options": [
-            "A dike",
-            "A straight joint",
-            "Pillow lava",
-            "Concentric layers"
-          ],
-          "correct": 3,
-          "lesson": {
-            "title": "A map made of nested bands",
-            "text": "Rock layers can appear as nested bands on a map. The garden shows that pattern clearly. The plants are standing in for different units."
-          },
-          "id": "10-1"
-        },
-        {
-          "type": "field",
-          "title": "Read the garden bands",
-          "prompt": "From an allowed pavement, count the nested planting zones from the green centre outward. Do not cross traffic or enter the island. Use the reference photo at the nearby stop if needed. For our miniature map, assign each zone a width of 2 m.",
-          "inputs": [
-            {
-              "label": "Planting zones counted",
-              "min": 1,
-              "max": 20,
-              "unit": "zones",
-              "integer": true
-            }
-          ],
-          "operation": "multiply",
-          "formula": "Model centre-to-edge distance = zones counted × 2 m",
-          "resultLabel": "Model distance in metres",
-          "tolerance": 0.11,
-          "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
-          "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
-          "factor": 2,
-          "lesson": {
-            "title": "Map distance uses a scale",
-            "text": "A model width turns a count of bands into a map distance. The two metres per band used here is a game value, not a survey of the garden."
-          },
-          "id": "10-2"
-        },
-        {
-          "type": "hotspot",
-          "title": "Find the inner zone",
-          "prompt": "Tap the broad green planted area enclosed by the inner hedge.",
-          "x": 51,
-          "y": 46,
-          "radius": 15,
-          "hint": "Look for the wide green centre, inside the thin yellow-green border.",
-          "explanation": "You found the inner zone. The different planting bands can stand in for different layers on a teaching map.",
-          "lesson": {
-            "title": "Follow a boundary",
-            "text": "A contact is a boundary between rock units. On a geological map, tracing contacts helps show how units fit together."
-          },
-          "id": "10-3"
-        },
-        {
-          "type": "choice",
-          "title": "Read the pattern",
-          "prompt": "Which simple pattern do the planting bands make?",
-          "options": [
-            "Nested bands, with one zone enclosed by another",
-            "A single straight crack through every layer",
-            "Two layers sliding horizontally past each other"
-          ],
-          "correct": 0,
-          "hint": "Follow a planting boundary around the green centre.",
-          "explanation": "The enclosed, nested bands are visible. We do not need to assign a complicated geological name to enjoy that map pattern.",
-          "lesson": {
-            "title": "Rings do not give the full answer",
-            "text": "Both domes and basins can make ring-like map patterns. Dip directions and layer ages help tell them apart."
-          },
-          "id": "10-4"
-        },
-        {
-          "type": "fieldnote",
-          "title": "Sketch a tiny geological map",
-          "prompt": "Using the photo, sketch or describe the inner green zone and two surrounding boundaries. Give each zone a different colour or letter. Do not walk into the traffic island.",
-          "hint": "A simple labelled drawing is enough. The outer curb is a road edge, not automatically another geological layer.",
-          "explanation": "Your field-journal entry turns a familiar campus pattern into a simple map. The app records this observation without claiming that the garden is real rock strata.",
-          "lesson": {
-            "title": "Rings do not give the full answer",
-            "text": "Both domes and basins can make ring-like map patterns. Dip directions and layer ages help tell them apart."
-          },
-          "id": "10-5"
-        }
-      ],
-      "featureLabel": "Concentric layers"
-    },
-    {
       "id": "provided-20261124-photo-01",
       "lat": 29.8625,
       "lng": 77.8975,
@@ -1388,6 +1140,254 @@
         }
       ],
       "featureLabel": "Columnar joints"
+    },
+    {
+      "id": "provided-20261124-additional-01",
+      "lat": 29.862257,
+      "lng": 77.895225,
+      "feature": "Volcanic arc",
+      "kind": "Campus look-alike / analogue",
+      "notes": "Intended feature: volcanic arc. The excavated mounds can stand in for a chain of volcanic centres in a teaching model, but the photo does not establish a curved arc, volcanic rocks or subduction.",
+      "other": "Screenshot: main tilt 37°; second orientation box 209°; small compass dial 28°. The bearing convention (dip azimuth or RHR strike) and exact measured surface are not shown. Do not use 28° as dip. The station location was supplied in your project export.",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "Stay on a safe public walkway. Excavation, loose earth, an open trench and traffic are visible. Do not approach or enter the work area, stand in the road, or place a physical clue there.",
+      "strike": null,
+      "dip": 37,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "title": "The Roadside Peaks",
+      "image": "assets/station-07-0.jpg",
+      "story": "Imagine these roadside mounds as a tiny landscape.",
+      "steps": [
+        {
+          "type": "choice",
+          "title": "What does it remind you of?",
+          "prompt": "If the mounds stand in for volcanoes, which larger feature could this chain represent?",
+          "options": [
+            "Columnar joints",
+            "An unconformity",
+            "Volcanic arc",
+            "A sill"
+          ],
+          "correct": 2,
+          "lesson": {
+            "title": "A chain above a sinking plate",
+            "text": "A volcanic arc is a chain of volcanoes linked to subduction, where one plate moves beneath another. These soil mounds stand in for volcanic centres in our model."
+          },
+          "id": "7-1"
+        },
+        {
+          "type": "field",
+          "title": "Map a short mound chain",
+          "prompt": "Stay on a safe public walkway away from the excavation and road. Count a short sequence of consecutive mounds; if they are hidden or have moved, use the photo while at the nearby safe stop. For our game map only, imagine the centres are 10 m apart.",
+          "inputs": [
+            {
+              "label": "Mounds in your chosen sequence",
+              "min": 2,
+              "max": 8,
+              "unit": "mounds",
+              "integer": true
+            }
+          ],
+          "operation": "spacing",
+          "formula": "Model distance from first to last = (mounds counted − 1) × 10 m",
+          "resultLabel": "Model first-to-last distance in metres",
+          "tolerance": 0.11,
+          "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+          "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
+          "factor": 10,
+          "lesson": {
+            "title": "Count spaces, not just points",
+            "text": "Four centres have three spaces between the first and last. That is why the model distance uses one fewer space than the number of mounds."
+          },
+          "id": "7-2"
+        },
+        {
+          "type": "hotspot",
+          "title": "Find the miniature chain",
+          "prompt": "Tap the chain of raised earth beside the road. In our teaching model, the mounds stand in for volcanic centres.",
+          "x": 45,
+          "y": 74,
+          "radius": 15,
+          "hint": "Look along the loose-earth ridge between the road and the dark excavated trench.",
+          "explanation": "The raised mounds provide the model. The trench and road are real hazards; you do not need to go there.",
+          "lesson": {
+            "title": "Not every volcano belongs to an arc",
+            "text": "Some volcanoes form above hot spots or at spreading plate boundaries. A line of volcanoes needs more context before it is called an arc."
+          },
+          "id": "7-3"
+        },
+        {
+          "type": "choice",
+          "title": "Give the chain a geological story",
+          "prompt": "In our teaching model, what plate process would explain a real volcanic arc?",
+          "options": [
+            "One plate descends beneath another, helping magma form.",
+            "Two plates slide past each other.",
+            "Two plates move apart without subduction."
+          ],
+          "correct": 0,
+          "hint": "A volcanic arc is associated with a plate moving down beneath another plate.",
+          "explanation": "That process is subduction. It is supplied geological context, not something demonstrated by this excavation.",
+          "lesson": {
+            "title": "Subduction helps magma form",
+            "text": "Water released from a sinking plate helps melting in the mantle above it. Magma can rise from there towards the surface."
+          },
+          "id": "7-4"
+        },
+        {
+          "type": "number",
+          "title": "Read the tilt, not the compass",
+          "prompt": "The saved main tilt reading is 37°. How far is that from vertical (90°)? Use the saved reading; do not enter the excavation to remeasure.",
+          "answer": 53,
+          "tolerance": 0,
+          "unit": "degrees",
+          "hint": "Subtract the tilt from 90: 90 − 37.",
+          "explanation": "The result is 53°. The small 28° dial is a compass reading, not the main tilt. The 209° bearing is retained without guessing its angle convention.",
+          "lesson": {
+            "title": "Separate compass and tilt",
+            "text": "A compass bearing describes a direction around the horizon. An tilt describes tilt. The two readings answer different questions."
+          },
+          "id": "7-5"
+        }
+      ],
+      "featureLabel": "Volcanic arc"
+    },
+    {
+      "id": "provided-20261124-photo-05",
+      "lat": 29.862,
+      "lng": 77.8945,
+      "feature": "Bedding and thin layers",
+      "kind": "Campus look-alike / analogue",
+      "notes": "A stack of thin manufactured sheets resembles layered material. Individual sheet edges and gaps are visible. Depositional history, natural bed thickness and true strike/dip cannot be determined from this pile.",
+      "other": "",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "The blue barrier and material pile may indicate a work or storage area. Do not approach, touch or move the stack, cross a barrier or enter a work area. Use an approved public viewing point; otherwise play from the photo.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "title": "The Sheet Stack",
+      "image": "assets/station-03-0.jpg",
+      "story": "A stack of sheets has a story hidden in its edges.",
+      "steps": [
+        {
+          "type": "choice",
+          "title": "What does it remind you of?",
+          "prompt": "Which geological feature is the closest match for this model or shape?",
+          "options": [
+            "A dike",
+            "Columnar joints",
+            "Bedding and thin layers",
+            "Pillow lava"
+          ],
+          "correct": 2,
+          "lesson": {
+            "title": "Layers tell a story",
+            "text": "Sediment can settle in layers over time. Thicker units are often called beds, while very thin layers are called laminations. This sheet pile is only a shape model."
+          },
+          "id": "3-1"
+        },
+        {
+          "type": "field",
+          "title": "Estimate a tiny stack",
+          "prompt": "Stay on an allowed public path. Pick a short run of visible sheets, count them, and roughly estimate their combined thickness in millimetres. If the stack has moved or is not safely visible, use the reference photo for your estimate while at the nearby safe stop. Do not approach or touch the pile.",
+          "inputs": [
+            {
+              "label": "Sheets in your chosen run",
+              "min": 3,
+              "max": 10,
+              "unit": "sheets",
+              "integer": true
+            },
+            {
+              "label": "Estimated combined thickness",
+              "min": 1,
+              "max": 200,
+              "unit": "mm",
+              "integer": false
+            }
+          ],
+          "operation": "average",
+          "formula": "Average sheet thickness = combined thickness ÷ sheets counted. Round to one decimal place.",
+          "resultLabel": "Average thickness in mm",
+          "tolerance": 0.11,
+          "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+          "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
+          "lesson": {
+            "title": "Average thickness",
+            "text": "Dividing a total thickness by the number of layers gives an average. Real layer thickness is measured across the layers, not along them."
+          },
+          "id": "3-2"
+        },
+        {
+          "type": "hotspot",
+          "title": "Find a layer trace",
+          "prompt": "Tap the dense set of thin, roughly horizontal sheet edges in the LEFT half of the stack, about halfway down the photograph.",
+          "x": 24,
+          "y": 53,
+          "radius": 16,
+          "hint": "Ignore the loose hanging strips. Look for many closely spaced sheet edges running left to right.",
+          "explanation": "These edges provide a visual comparison for repeated thin layers. A hanging strip is a different kind of feature.",
+          "lesson": {
+            "title": "Trace one layer",
+            "text": "A layer trace is the line you see where a layer meets a surface. Following the same trace helps connect observations at different places."
+          },
+          "id": "3-3"
+        },
+        {
+          "type": "choice",
+          "title": "Separate the clue from the clutter",
+          "prompt": "Which observation makes the stack useful as a layering model?",
+          "options": [
+            "Many thin sheets lie one above another.",
+            "The fence gives the age of every layer.",
+            "Every gap proves a geological fault."
+          ],
+          "correct": 0,
+          "hint": "Describe the repeated geometry that is actually visible.",
+          "explanation": "Repeated sheets are visible. The fence and gaps do not establish an ancient environment or fault movement.",
+          "lesson": {
+            "title": "Bedding is a useful reference",
+            "text": "Geologists compare the directions of beds to look for folding or tilting. Loose sheets can tilt too, but they do not prove a natural fold."
+          },
+          "id": "3-4"
+        },
+        {
+          "type": "number",
+          "title": "Build a tiny layer model",
+          "prompt": "For a separate model, imagine 12 sheets, each 2 mm thick, with no gaps. What is their combined thickness? These values are supplied for the puzzle, not measured from the photo.",
+          "answer": 24,
+          "tolerance": 0,
+          "unit": "mm",
+          "hint": "Multiply the sheet count by one sheet’s thickness: 12 × 2.",
+          "explanation": "The total is 24 mm. This simple calculation shows why layer thickness and layer count are different observations.",
+          "lesson": {
+            "title": "Count and thickness differ",
+            "text": "Twelve thin layers can be thinner overall than one thick bed. Recording both count and thickness gives a clearer description."
+          },
+          "id": "3-5"
+        },
+        {
+          "type": "fieldnote",
+          "title": "Follow two traces safely",
+          "prompt": "Use the photo, or an approved public viewpoint without approaching the pile. Describe one sheet edge near the top and one near the bottom. Do they look roughly parallel or differently oriented? Note that loose stacking and perspective can affect the appearance.",
+          "hint": "Do not enter the storage area or touch the pile. A photo-based comparison is sufficient here.",
+          "explanation": "Your note compares visible traces while avoiding an unsupported claim about geological folding or deposition.",
+          "lesson": {
+            "title": "Count and thickness differ",
+            "text": "Twelve thin layers can be thinner overall than one thick bed. Recording both count and thickness gives a clearer description."
+          },
+          "id": "3-6"
+        }
+      ],
+      "featureLabel": "Bedding and thin layers"
     }
   ]
 }
