@@ -1,0 +1,1088 @@
+{
+  "version": "1.0.0",
+  "stations": [
+    {
+      "id": "provided-20261124-photo-03",
+      "lat": 29.8636,
+      "lng": 77.8993,
+      "name": "The Zigzag Facade",
+      "feature": "Chevron Folding",
+      "kind": "Campus look-alike / analogue",
+      "notes": "The dark angular facade frames resemble the sharp hinges and straight limbs of a chevron fold. The building corner and camera perspective also influence the V-shaped appearance; this is architecture, not folded rock.",
+      "other": "",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "View from a permitted pedestrian space at ground level. Keep entrances clear. Do not enter the building or climb to inspect the frames.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "photos": [
+        {
+          "name": "photo-03.png",
+          "src": "assets/station-01-0.jpg"
+        }
+      ],
+      "puzzle": {
+        "reviewed": true,
+        "title": "The Zigzag Facade",
+        "intro": "A building has a repeating zigzag hidden in plain sight. Find the sharp corners, follow the pattern, and decide what it can teach us about folds.",
+        "reward": "Chevron detective",
+        "takeaway": "Chevron folds have relatively straight limbs and sharp hinges. The facade is a visual analogy: perspective and building geometry create its pattern. The photo alone cannot establish an anticline, syncline, fold axis or true bedding dip.",
+        "steps": [
+          {
+            "type": "field",
+            "title": "Count the zigzags on site",
+            "prompt": "From a permitted viewing area, count the complete dark V frames on the right of the central projecting column. Each V has two sloping sides. Count carefully; a partly hidden frame can change your estimate by one.",
+            "inputs": [
+              {
+                "label": "Complete V frames counted",
+                "min": 4,
+                "max": 6,
+                "unit": "frames",
+                "integer": true
+              }
+            ],
+            "operation": "multiply",
+            "formula": "Sloping sides = V frames × 2",
+            "resultLabel": "Total sloping sides",
+            "tolerance": 0.11,
+            "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+            "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
+            "factor": 2
+          },
+          {
+            "type": "hotspot",
+            "title": "Find the hinge look-alike",
+            "prompt": "Find the highest complete dark V-shaped frame to the RIGHT of the central projecting column. Tap its lowest corner — the point of the V.",
+            "x": 58.5,
+            "y": 43.2,
+            "radius": 7,
+            "hint": "Start at the topmost dark horizontal frame on the right and follow its diagonal down to the corner.",
+            "explanation": "The corner plays the role of a sharp fold hinge in our analogy; the straighter sides resemble fold limbs."
+          },
+          {
+            "type": "number",
+            "title": "Follow the repeated pattern",
+            "prompt": "Count the complete dark V-shaped frames on the RIGHT of the central projecting column, from highest to lowest. Ignore the frames on the left.",
+            "answer": 5,
+            "tolerance": 0,
+            "unit": "frames",
+            "hint": "Follow one side of the central column down the photo. There are five complete right-hand V frames.",
+            "explanation": "You traced the same angular shape at five levels. This is a count of architectural frames, not a count of rock beds."
+          },
+          {
+            "type": "choice",
+            "title": "Choose the closest match",
+            "prompt": "Which pair of features makes this a useful chevron-fold look-alike?",
+            "options": [
+              "Straight-looking sides meeting at sharp corners",
+              "Rounded bubbles trapped inside rock",
+              "A single unbroken horizontal surface"
+            ],
+            "correct": 0,
+            "hint": "Focus on the shape of each V, not the building material.",
+            "explanation": "Sharp hinges and straighter limbs are the useful comparison. The building itself has not undergone geological folding."
+          },
+          {
+            "type": "fieldnote",
+            "title": "Check it on campus",
+            "prompt": "Visit the pinned viewing area if permitted. Without blocking access, move a few steps along the walkway and describe how one V changes in appearance. Does the viewing angle affect the shape you see? If access is unavailable, record that and describe the photo instead.",
+            "hint": "Compare the same frame from two safe viewpoints. Do not try to measure true bedding dip from the photograph.",
+            "explanation": "Your note separates the visible geometry from the effect of perspective. Field notes are recorded for review, not automatically graded."
+          }
+        ],
+        "requiresArrival": true
+      }
+    },
+    {
+      "id": "provided-20261124-photo-04",
+      "lat": 29.8635,
+      "lng": 77.899,
+      "name": "The Uneven Bend",
+      "feature": "Asymmetric Fold",
+      "kind": "Campus look-alike / analogue",
+      "notes": "The curved tree trunk is a visual analogy for an uneven bend. It is not a geological fold, and the trunk does not expose a pair of rock-layer limbs.",
+      "other": "",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "Observe from the permitted paved area. Do not step into planting beds, climb the tree, touch electrical or AC equipment, or obstruct access.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "photos": [
+        {
+          "name": "photo-04.png",
+          "src": "assets/station-02-0.jpg"
+        }
+      ],
+      "puzzle": {
+        "reviewed": true,
+        "title": "The Uneven Bend",
+        "intro": "One trunk is almost straight. The other takes a very different route. Find the bend and see what an uneven shape can — and cannot — tell us.",
+        "reward": "Asymmetry spotter",
+        "takeaway": "An asymmetric geological fold has unequal limb inclinations about its axial plane. This curved trunk illustrates an uneven bend only; it does not demonstrate actual folded layers or establish a fold axis.",
+        "steps": [
+          {
+            "type": "field",
+            "title": "Compare two directions",
+            "prompt": "From the paved viewing area, roughly estimate the angles to horizontal of the trunk just above and below the bend. You can use a phone clinometer as a sighting guide. These are apparent trunk directions in your view, not bedding dips.",
+            "inputs": [
+              {
+                "label": "Upper segment angle",
+                "min": 0,
+                "max": 90,
+                "unit": "degrees",
+                "integer": false
+              },
+              {
+                "label": "Lower segment angle",
+                "min": 0,
+                "max": 90,
+                "unit": "degrees",
+                "integer": false
+              }
+            ],
+            "operation": "difference",
+            "formula": "Direction difference = larger angle − smaller angle",
+            "resultLabel": "Difference in degrees",
+            "tolerance": 0.11,
+            "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+            "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter."
+          },
+          {
+            "type": "hotspot",
+            "title": "Spot the turn",
+            "prompt": "Follow the curved trunk on the right. Tap the pronounced bend in its lower half, where it changes direction most clearly.",
+            "x": 71,
+            "y": 66,
+            "radius": 11,
+            "hint": "Look just above the foreground leaves, well below the branch junction.",
+            "explanation": "You located the strongest visible change in direction. That is the useful visual clue, rather than the tree’s bark texture."
+          },
+          {
+            "type": "choice",
+            "title": "Compare the two sides",
+            "prompt": "Which observation fits the curved trunk in this photo?",
+            "options": [
+              "The parts above and below the bend have different directions.",
+              "It contains a visible fault cutting rock layers.",
+              "It shows two perfectly mirror-symmetric rock limbs."
+            ],
+            "correct": 0,
+            "hint": "Compare the path of the trunk just above and just below the turn.",
+            "explanation": "Different directions give us an asymmetry analogy. They do not turn a tree into a geological fold."
+          },
+          {
+            "type": "number",
+            "title": "Try an uneven-fold mini-model",
+            "prompt": "A separate teaching model has one fold limb dipping 20° and the other dipping 60°. How much do the two dip angles differ? These are supplied model values, not measurements from this tree.",
+            "answer": 40,
+            "tolerance": 0,
+            "unit": "degrees",
+            "hint": "Subtract the smaller angle from the larger: 60 − 20.",
+            "explanation": "The difference is 40°. Unequal limb inclinations help describe asymmetry in a real fold. We have not measured bedding dip from a trunk."
+          },
+          {
+            "type": "fieldnote",
+            "title": "Make a field comparison",
+            "prompt": "From the safe paved viewing area, compare the straight trunk and the bent trunk. Record which part changes direction and sketch or describe its shape. If you estimate a trunk angle, label it a trunk angle, not bedding dip.",
+            "hint": "Use the straight trunk as a visual reference. Keep off the planting bed.",
+            "explanation": "Your observation records the actual object and keeps the geological analogy separate from it."
+          }
+        ],
+        "requiresArrival": true
+      }
+    },
+    {
+      "id": "provided-20261124-photo-05",
+      "lat": 29.862,
+      "lng": 77.8945,
+      "name": "The Layer Stack",
+      "feature": "Sedimentary bedding, Lamination and Stratification",
+      "kind": "Campus look-alike / analogue",
+      "notes": "A stack of thin manufactured sheets resembles layered material. Individual sheet edges and gaps are visible. Depositional history, natural bed thickness and true strike/dip cannot be determined from this pile.",
+      "other": "",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "The blue barrier and material pile may indicate a work or storage area. Do not approach, touch or move the stack, cross a barrier or enter a work area. Use an approved public viewing point; otherwise play from the photo.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "photos": [
+        {
+          "name": "photo-05.png",
+          "src": "assets/station-03-0.jpg"
+        }
+      ],
+      "puzzle": {
+        "reviewed": true,
+        "title": "The Layer Stack",
+        "intro": "This is a pile of manufactured sheets, but its many thin edges can help us think about layers. Your job is to follow the layers without inventing a geological history.",
+        "reward": "Layer tracker",
+        "takeaway": "Sedimentary bedding and lamination are natural layering at different scales. This stack illustrates repeated sheets and changing apparent orientation, but its manufactured materials are not sedimentary strata and their stacking order is not a proven geological time sequence.",
+        "steps": [
+          {
+            "type": "field",
+            "title": "Estimate a tiny stack",
+            "prompt": "Stay on a permitted public path. Pick a short run of visible sheets, count them, and roughly estimate their combined thickness in millimetres. If the stack has moved or is not safely visible, use the reference photo for your estimate while at the nearby safe stop. Do not approach or touch the pile.",
+            "inputs": [
+              {
+                "label": "Sheets in your chosen run",
+                "min": 3,
+                "max": 10,
+                "unit": "sheets",
+                "integer": true
+              },
+              {
+                "label": "Estimated combined thickness",
+                "min": 1,
+                "max": 200,
+                "unit": "mm",
+                "integer": false
+              }
+            ],
+            "operation": "average",
+            "formula": "Average sheet thickness = combined thickness ÷ sheets counted. Round to one decimal place.",
+            "resultLabel": "Average thickness in mm",
+            "tolerance": 0.11,
+            "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+            "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter."
+          },
+          {
+            "type": "hotspot",
+            "title": "Find a layer trace",
+            "prompt": "Tap the dense set of thin, roughly horizontal sheet edges in the LEFT half of the stack, about halfway down the photograph.",
+            "x": 24,
+            "y": 53,
+            "radius": 16,
+            "hint": "Ignore the loose hanging strips. Look for many closely spaced sheet edges running left to right.",
+            "explanation": "These edges provide a visual comparison for repeated thin layers. A hanging strip is a different kind of feature."
+          },
+          {
+            "type": "choice",
+            "title": "Separate the clue from the clutter",
+            "prompt": "Which observation makes the stack useful as a layering analogy?",
+            "options": [
+              "Many thin sheets lie one above another.",
+              "The blue fence proves an ancient ocean was here.",
+              "Every gap proves a geological fault."
+            ],
+            "correct": 0,
+            "hint": "Describe the repeated geometry that is actually visible.",
+            "explanation": "Repeated sheets are visible. The fence and gaps do not establish an ancient environment or fault movement."
+          },
+          {
+            "type": "number",
+            "title": "Build a tiny layer model",
+            "prompt": "For a separate model, imagine 12 sheets, each 2 mm thick, with no gaps. What is their combined thickness? These values are supplied for the puzzle, not measured from the photo.",
+            "answer": 24,
+            "tolerance": 0,
+            "unit": "mm",
+            "hint": "Multiply the sheet count by one sheet’s thickness: 12 × 2.",
+            "explanation": "The total is 24 mm. This simple calculation shows why layer thickness and layer count are different observations."
+          },
+          {
+            "type": "fieldnote",
+            "title": "Follow two traces safely",
+            "prompt": "Use the photo, or an approved public viewpoint without approaching the pile. Describe one sheet edge near the top and one near the bottom. Do they look roughly parallel or differently oriented? Note that loose stacking and perspective can affect the appearance.",
+            "hint": "Do not enter the storage area or touch the pile. A photo-based comparison is sufficient here.",
+            "explanation": "Your note compares visible traces while avoiding an unsupported claim about geological folding or deposition."
+          }
+        ],
+        "requiresArrival": true,
+        "photoOnly": true
+      }
+    },
+    {
+      "id": "0879d4d8-b13b-4f7c-9a11-2e3039760f06",
+      "lat": 29.868888,
+      "lng": 77.89577,
+      "name": "Angular Unconformity",
+      "feature": "Angular Unconformity",
+      "kind": "Campus look-alike / analogue",
+      "notes": "The inclined bars below a roughly horizontal rail illustrate an angular relationship. Use the lower bars as older tilted layer traces and the rail as a model erosion surface. The upper vertical bars are not younger horizontal beds, and the gate is not a natural unconformity.",
+      "other": "",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "Photo-assisted mission from a nearby safe public viewing area. The image shows a locked electrical installation with a danger sign, loose debris and a drain. Do not approach, touch or open the gate or enter the enclosure.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "photos": [
+        {
+          "name": "image.png",
+          "src": "assets/station-04-0.jpg"
+        }
+      ],
+      "puzzle": {
+        "reviewed": true,
+        "photoOnly": true,
+        "title": "Angular Unconformity",
+        "intro": "The gate contains two directions: sloping bars and a cross-rail. Use that contrast to imagine tilted layers cut by an erosion surface. We’ll build the rest of the geological story as a model.",
+        "reward": "Time-gap detective",
+        "takeaway": "An angular unconformity separates older tilted layers from younger layers deposited after erosion. The gate illustrates an angular relationship only. Its upper vertical bars do not represent younger horizontal beds, and the photograph is not evidence of a natural unconformity.",
+        "steps": [
+          {
+            "type": "field",
+            "title": "Sight a sloping trace",
+            "prompt": "Stay on the public walkway, well outside the electrical enclosure. Roughly estimate a lower sloping bar’s angle to horizontal; use a phone clinometer as a sighting guide, or use the photo from the safe stop if the gate is not visible. Work out its complementary angle. Never approach or touch the gate.",
+            "inputs": [
+              {
+                "label": "Estimated bar angle to horizontal",
+                "min": 5,
+                "max": 85,
+                "unit": "degrees",
+                "integer": false
+              }
+            ],
+            "operation": "complement",
+            "formula": "Angle to vertical = 90° − your angle to horizontal",
+            "resultLabel": "Angle to vertical in degrees",
+            "tolerance": 0.11,
+            "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+            "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter."
+          },
+          {
+            "type": "hotspot",
+            "title": "Find the model boundary",
+            "prompt": "Tap the cross-rail where the lower sloping bars stop and the upper upright bars begin.",
+            "x": 51,
+            "y": 25,
+            "radius": 12,
+            "hint": "Trace the long rail across the middle-upper part of the gate. Ignore the topmost outer frame.",
+            "explanation": "This rail can stand in for an erosion surface that truncates older tilted layer traces in a teaching model."
+          },
+          {
+            "type": "choice",
+            "title": "Spot the angular relationship",
+            "prompt": "If the sloping lower bars represent older layers and the cross-rail represents an erosion surface, what is the useful observation?",
+            "options": [
+              "The layer traces meet the model surface at an angle.",
+              "The gate proves the campus rocks were tilted.",
+              "The warning sign tells us the age of the layers."
+            ],
+            "correct": 0,
+            "hint": "Compare directions. The analogy is about geometry, not the origin of the metalwork.",
+            "explanation": "The angle is visible. A complete geological model would also need younger layers above the erosion surface."
+          },
+          {
+            "type": "choice",
+            "title": "Put the story in order",
+            "prompt": "Which sequence could produce a real angular unconformity?",
+            "options": [
+              "Older layers form, tilt, are eroded, then younger layers are deposited.",
+              "All layers form at once and stay unchanged.",
+              "The colour of the gate changes, then rocks become younger."
+            ],
+            "correct": 0,
+            "hint": "Tilting and erosion must happen before the younger cover is deposited.",
+            "explanation": "An unconformity records a break in the geological record. The gate helps introduce the geometry, while this sequence supplies the geological model."
+          },
+          {
+            "type": "number",
+            "title": "Try a simple angle model",
+            "prompt": "In a separate model, the older layers are tilted 40° and the younger layers are horizontal at 0°. What is the angular difference? These are supplied numbers, not measurements from the gate.",
+            "answer": 40,
+            "tolerance": 0,
+            "unit": "degrees",
+            "hint": "Subtract 0° from 40°.",
+            "explanation": "The model’s angular difference is 40°. Measuring a line in this perspective photo would not give a true bedding dip."
+          }
+        ],
+        "requiresArrival": true
+      }
+    },
+    {
+      "id": "5cf4d2f6-640a-4d2a-a5c4-64a10a1fc547",
+      "lat": 29.868487,
+      "lng": 77.896013,
+      "name": "Pillow Basalts",
+      "feature": "Pillow Basalts",
+      "kind": "Campus look-alike / analogue",
+      "notes": "Rounded, lobate forms are visible among soil and vegetation. They offer a pillow-shape analogy, but the material and its origin cannot be identified reliably from this photograph. Basalt, chilled lava margins and an underwater eruption are not established.",
+      "other": "",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "Photo-assisted mission from a nearby safe public viewing area. Do not move stones or roots, dig, handle the rusty metal or enter vegetation to inspect the forms.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "photos": [
+        {
+          "name": "image.png",
+          "src": "assets/station-05-0.jpg"
+        }
+      ],
+      "puzzle": {
+        "reviewed": true,
+        "photoOnly": true,
+        "title": "Pillow Basalts",
+        "intro": "These rounded forms look a little like pillows. Start with the shape, then separate a useful resemblance from a rock identification we cannot yet make.",
+        "reward": "Pillow-shape investigator",
+        "takeaway": "Real pillow lava forms rounded lobes as lava is chilled in water. Rounded shapes alone do not identify basalt or an eruption environment. This station is a visual analogy and an exercise in checking evidence.",
+        "steps": [
+          {
+            "type": "field",
+            "title": "Compare a rounded shape",
+            "prompt": "From a safe public viewing area, choose one rounded outline and estimate its apparent width and height in the same units. Finger-widths held at arm’s length are fine. If the forms are hidden, use the photo while at the safe stop. Do not touch the objects or enter vegetation.",
+            "inputs": [
+              {
+                "label": "Apparent width",
+                "min": 0.1,
+                "max": 100,
+                "unit": "matching units",
+                "integer": false
+              },
+              {
+                "label": "Apparent height",
+                "min": 0.1,
+                "max": 100,
+                "unit": "matching units",
+                "integer": false
+              }
+            ],
+            "operation": "ratio",
+            "formula": "Shape ratio = width ÷ height. Round to one decimal place.",
+            "resultLabel": "Width-to-height ratio",
+            "tolerance": 0.11,
+            "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+            "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter."
+          },
+          {
+            "type": "hotspot",
+            "title": "Find a pillow-like lobe",
+            "prompt": "Tap the broad rounded form near the centre-left, below the smaller upper lobes.",
+            "x": 38,
+            "y": 47,
+            "radius": 16,
+            "hint": "Look for the large bulbous outline, rather than the straight rusty rod.",
+            "explanation": "The rounded outline is the visual resemblance. It does not by itself tell us whether the object is rock, root-like material or something else."
+          },
+          {
+            "type": "choice",
+            "title": "Record an observation first",
+            "prompt": "Which statement can you support directly from this photo?",
+            "options": [
+              "Several rounded, lobate forms are visible.",
+              "These are definitely basalt pillows formed under the sea.",
+              "The exact eruption temperature is known."
+            ],
+            "correct": 0,
+            "hint": "Choose what you can see, rather than a history that would require more evidence.",
+            "explanation": "Shape is an observation. Rock type and formation history require additional evidence."
+          },
+          {
+            "type": "choice",
+            "title": "Learn the real geological process",
+            "prompt": "In a real pillow-lava setting, what helps create the rounded outer forms?",
+            "options": [
+              "Water chills the outside of erupting lava.",
+              "Garden soil always turns into basalt.",
+              "A compass bends every rock into a pillow."
+            ],
+            "correct": 0,
+            "hint": "Think about hot lava meeting much colder water.",
+            "explanation": "Rapid chilling in water helps create a crust around growing lava lobes. That process is geological context, not a conclusion about this campus photograph."
+          },
+          {
+            "type": "fieldnote",
+            "title": "Make the evidence test",
+            "prompt": "Write one resemblance to pillow lava and one piece of evidence you would still need before identifying the material as pillow basalt. Use only the photo; do not handle the objects.",
+            "hint": "For example, distinguish a rounded outline from evidence about rock composition or a chilled outer margin.",
+            "explanation": "Your note separates an analogy from an identification. It is saved for review rather than automatically judged as a geological diagnosis."
+          }
+        ],
+        "requiresArrival": true
+      }
+    },
+    {
+      "id": "7fd21048-ac88-42f5-9c56-300e942b8f72",
+      "lat": 29.868407,
+      "lng": 77.896748,
+      "name": "Dike and Sill",
+      "feature": "Dike and Sill",
+      "kind": "Campus look-alike / analogue",
+      "notes": "The manufactured concrete edging has a long roughly horizontal arm and an upright projecting piece. Assign the long arm as a layer direction in a teaching model: the transverse piece can illustrate a dike-like relationship and a parallel strip a sill-like relationship. The concrete is not an observed igneous intrusion.",
+      "other": "",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "Photo-assisted mission from a nearby safe public viewing area. Do not step into planted ground, handle broken edging, disturb vegetation or touch sharp fragments.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "photos": [
+        {
+          "name": "image.png",
+          "src": "assets/station-06-0.jpg"
+        }
+      ],
+      "puzzle": {
+        "reviewed": true,
+        "photoOnly": true,
+        "title": "Dike and Sill",
+        "intro": "A T-shaped piece of edging makes a tiny intrusion model. First imagine that the long curb marks a layer direction. Then compare the piece that crosses it with the strip that runs along it.",
+        "reward": "Intrusion mapper",
+        "takeaway": "A dike cuts across existing layering; a sill lies broadly parallel to it. These names describe relationships to the host layers, not simply vertical versus horizontal orientation. This concrete edging is a geometry model, not an igneous body.",
+        "steps": [
+          {
+            "type": "field",
+            "title": "Compare the two arms",
+            "prompt": "Stay on a permitted path. Estimate the apparent angle to horizontal of the long curb edge and the short projecting arm, in the same view. Use the reference photo at the safe stop if needed. Treat them as outlines in a model; do not touch or step into the edging.",
+            "inputs": [
+              {
+                "label": "Long arm angle",
+                "min": 0,
+                "max": 90,
+                "unit": "degrees",
+                "integer": false
+              },
+              {
+                "label": "Short arm angle",
+                "min": 0,
+                "max": 90,
+                "unit": "degrees",
+                "integer": false
+              }
+            ],
+            "operation": "difference",
+            "formula": "Angle difference = larger reading − smaller reading",
+            "resultLabel": "Difference in degrees",
+            "tolerance": 0.11,
+            "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+            "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter."
+          },
+          {
+            "type": "hotspot",
+            "title": "Find the cross-cutting piece",
+            "prompt": "Tap the upright projecting piece near the middle, above the long curb. In our model it stands across the assigned layer direction.",
+            "x": 41,
+            "y": 24,
+            "radius": 11,
+            "hint": "Follow the short stem of the T upward from its junction with the long arm.",
+            "explanation": "With the long curb assigned as the layer direction, this transverse piece is our dike-shaped comparison."
+          },
+          {
+            "type": "hotspot",
+            "title": "Find the parallel strip",
+            "prompt": "Tap the long upper edge of the curb on the RIGHT of the junction. It runs along our assigned layer direction.",
+            "x": 66,
+            "y": 27,
+            "radius": 13,
+            "hint": "Move right from the central junction and follow the long curb edge.",
+            "explanation": "A strip along the layer direction is the sill-shaped comparison. The pieces themselves are manufactured edging."
+          },
+          {
+            "type": "choice",
+            "title": "Choose the relationship",
+            "prompt": "What is the most useful distinction between a dike and a sill?",
+            "options": [
+              "A dike cuts across host layers; a sill runs broadly parallel to them.",
+              "A dike must always be grey and a sill must always be green.",
+              "A dike is any vertical line in any photograph."
+            ],
+            "correct": 0,
+            "hint": "Use the direction relative to the host layers, not colour or gravity alone.",
+            "explanation": "The relationship to layering matters. Tilted host layers can make real intrusions look different from this simple model."
+          },
+          {
+            "type": "choice",
+            "title": "Use cross-cutting to reason about time",
+            "prompt": "In a separate geological model, magma cuts through rock layers that already exist. Which is older?",
+            "options": [
+              "The layers that the magma cuts",
+              "The intrusion that cuts the layers",
+              "Their age can be read from the nearest leaf"
+            ],
+            "correct": 0,
+            "hint": "The host layers must be present before magma can cut through them.",
+            "explanation": "Cross-cutting relationships help establish relative ages. This time sequence belongs to the model, not the construction history of the curb."
+          }
+        ],
+        "requiresArrival": true
+      }
+    },
+    {
+      "id": "provided-20261124-additional-01",
+      "lat": 29.862257,
+      "lng": 77.895225,
+      "name": "Volcanic Arc",
+      "feature": "Volcanic Arc",
+      "kind": "Campus look-alike / analogue",
+      "notes": "Intended feature: volcanic arc. The excavated mounds can stand in for a chain of volcanic centres in a teaching model, but the photo does not establish a curved arc, volcanic rocks or subduction.",
+      "other": "Screenshot: main inclination 37°; second orientation box 209°; small compass dial 28°. The bearing convention (dip azimuth or RHR strike) and exact measured surface are not shown. Do not use 28° as dip. The station location was supplied in your project export.",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "Photo-assisted mission from a nearby safe public viewing area. Excavation, loose earth, an open trench and traffic are visible. Do not approach or enter the work area, stand in the road, or place a physical clue there.",
+      "strike": null,
+      "dip": 37,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "photos": [
+        {
+          "name": "image.png",
+          "src": "assets/station-07-0.jpg"
+        }
+      ],
+      "puzzle": {
+        "reviewed": true,
+        "photoOnly": true,
+        "title": "Mound Chain — volcanic arc analogy",
+        "intro": "Imagine the mounds as a chain of miniature volcanoes. Use the photo as a model, then work out what extra idea turns a chain of volcanoes into a volcanic arc. Play from the photo; this work area is not a field stop.",
+        "reward": "Volcanic arc explorer",
+        "takeaway": "Volcanic arcs are chains of volcanoes associated with subduction. These excavated mounds are only a visual stand-in. Their shape and the phone reading do not prove volcanism, subduction or an arc on campus.",
+        "steps": [
+          {
+            "type": "field",
+            "title": "Map a short mound chain",
+            "prompt": "Stay on a safe public walkway away from the excavation and road. Count a short sequence of consecutive mounds; if they are hidden or have moved, use the photo while at the nearby safe stop. For our game map only, imagine the centres are 10 m apart.",
+            "inputs": [
+              {
+                "label": "Mounds in your chosen sequence",
+                "min": 2,
+                "max": 8,
+                "unit": "mounds",
+                "integer": true
+              }
+            ],
+            "operation": "spacing",
+            "formula": "Model distance from first to last = (mounds counted − 1) × 10 m",
+            "resultLabel": "Model first-to-last distance in metres",
+            "tolerance": 0.11,
+            "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+            "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
+            "factor": 10
+          },
+          {
+            "type": "hotspot",
+            "title": "Find the miniature chain",
+            "prompt": "Tap the chain of raised earth beside the road. In our teaching model, the mounds stand in for volcanic centres.",
+            "x": 45,
+            "y": 74,
+            "radius": 15,
+            "hint": "Look along the loose-earth ridge between the road and the dark excavated trench.",
+            "explanation": "The raised mounds provide the model. The trench and road are real hazards; you do not need to go there."
+          },
+          {
+            "type": "choice",
+            "title": "Give the chain a geological story",
+            "prompt": "In our teaching model, what plate process would explain a real volcanic arc?",
+            "options": [
+              "One plate descends beneath another, helping magma form.",
+              "The campus road paint turns into lava.",
+              "Any pile of loose soil automatically becomes a volcano."
+            ],
+            "correct": 0,
+            "hint": "A volcanic arc is associated with a plate moving down beneath another plate.",
+            "explanation": "That process is subduction. It is supplied geological context, not something demonstrated by this excavation."
+          },
+          {
+            "type": "number",
+            "title": "Read the tilt, not the compass",
+            "prompt": "The saved main inclination reading is 37°. How far is that from vertical (90°)? Use the saved reading; do not enter the excavation to remeasure.",
+            "answer": 53,
+            "tolerance": 0,
+            "unit": "degrees",
+            "hint": "Subtract the inclination from 90: 90 − 37.",
+            "explanation": "The result is 53°. The small 28° dial is a compass reading, not the main inclination. The 209° bearing is retained without guessing its angle convention."
+          }
+        ],
+        "requiresArrival": true
+      }
+    },
+    {
+      "id": "provided-20261124-additional-02",
+      "lat": 29.86277777777778,
+      "lng": 77.89972222222222,
+      "name": "Arch shaped Fold",
+      "feature": "Arch shaped Fold",
+      "kind": "Campus look-alike / analogue",
+      "notes": "Two blue inclined members meet at a sharp upper corner, an accessible shape analogy for an arch-shaped fold. The steel frame is manufactured; it is not a folded rock layer.",
+      "other": "Screenshot: main inclination 36°; second orientation box 276°; small compass dial 93°. Coordinates shown as 29°51′46″N, 77°53′59″E, converted to decimal degrees. Bearing convention and the particular measured member/surface are unconfirmed. The 93° dial is not dip.",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "Photo-assisted mission from a nearby safe public viewing area. The frame stands beside an open pit, equipment and metal structures. Do not climb, touch or approach the equipment or pit. Use the supplied image.",
+      "strike": null,
+      "dip": 36,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "photos": [
+        {
+          "name": "image.png",
+          "src": "assets/station-08-0.jpg"
+        }
+      ],
+      "puzzle": {
+        "reviewed": true,
+        "photoOnly": true,
+        "title": "The Triangular Frame",
+        "intro": "A blue frame makes a simple mountain-shaped outline. Spot its two sides, find their meeting point, and use the recorded inclination for a quick angle challenge.",
+        "reward": "Fold shape finder",
+        "takeaway": "Two inclined sides meeting at an upper hinge resemble an arch-shaped fold. A shape alone does not establish an anticline: rock-layer ages would also be needed. This manufactured frame supplies an analogy, not geological bedding.",
+        "steps": [
+          {
+            "type": "field",
+            "title": "Estimate a limb direction",
+            "prompt": "From a public viewing area well away from the pit and equipment, estimate one outer blue member’s angle to horizontal. Use a phone clinometer as a sighting guide, or the reference photo at the nearby safe stop. No climbing, contact with equipment, or approach to the pit is needed.",
+            "inputs": [
+              {
+                "label": "Estimated slope angle",
+                "min": 5,
+                "max": 85,
+                "unit": "degrees",
+                "integer": false
+              }
+            ],
+            "operation": "complement",
+            "formula": "Complementary angle = 90° − your estimated slope angle",
+            "resultLabel": "Complementary angle in degrees",
+            "tolerance": 0.11,
+            "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+            "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter."
+          },
+          {
+            "type": "hotspot",
+            "title": "Find the upper hinge look-alike",
+            "prompt": "Tap the point where the two outer blue sloping members meet at the top.",
+            "x": 50,
+            "y": 38,
+            "radius": 8,
+            "hint": "Follow the two long outer blue members upward to the peak.",
+            "explanation": "The peak acts as our hinge look-alike. The two slopes act as limbs in this simple model."
+          },
+          {
+            "type": "choice",
+            "title": "Follow the two sides",
+            "prompt": "What simple shape do the two blue members make?",
+            "options": [
+              "An arch or peak with two inclined sides",
+              "A long, narrow depression",
+              "A group of round holes"
+            ],
+            "correct": 0,
+            "hint": "Trace the outer blue outline, not the smaller yellow braces.",
+            "explanation": "The outer frame rises to a peak. Its geometry can illustrate an arch-shaped fold without implying that the steel is folded rock."
+          },
+          {
+            "type": "number",
+            "title": "Use the recorded inclination",
+            "prompt": "The saved main inclination is 36°. What angle completes it to a right angle of 90°? Use the recorded value, not a new measurement of the steel frame.",
+            "answer": 54,
+            "tolerance": 0,
+            "unit": "degrees",
+            "hint": "Work out 90 − 36.",
+            "explanation": "The complementary angle is 54°. The small 93° compass dial is a different reading; it must not be treated as a dip angle."
+          },
+          {
+            "type": "choice",
+            "title": "What can the photo tell us?",
+            "prompt": "Which conclusion is supported?",
+            "options": [
+              "The frame is a useful fold-shape analogy; rock ages are not supplied.",
+              "The photo proves the oldest rock is in the middle.",
+              "The campus has an active volcanic eruption."
+            ],
+            "correct": 0,
+            "hint": "Separate the visible manufactured shape from a geological interpretation.",
+            "explanation": "An anticline needs age relationships as well as appropriate geometry. We keep this station’s feature simple: an arch-shaped fold analogy."
+          }
+        ],
+        "requiresArrival": true
+      }
+    },
+    {
+      "id": "provided-20261124-additional-03",
+      "lat": 29.8683577,
+      "lng": 77.8966467,
+      "name": "Rift valley",
+      "feature": "Rift Valley",
+      "kind": "Campus look-alike / analogue",
+      "notes": "A narrow, lower channel lies between higher edges. This is a man-made drain, useful as a simple rift-valley shape analogy. No lateral displacement or bounding geological faults are demonstrated.",
+      "other": "Supplied GPS: latitude 29.8683577, longitude 77.8966467; altitude 280.5104507 m as displayed (GPS estimate; vertical datum and accuracy unknown). Original screenshot label was Transform fault; revised to a rift-valley shape analogy at the user’s request.",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "Use the photo from a nearby safe public viewing area because an open drain, pipe and uneven edges are visible. Do not approach the edge, step across, enter the drain or use the pipe as support.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "photos": [
+        {
+          "name": "additional-03.png",
+          "src": "assets/station-09-0.jpg"
+        }
+      ],
+      "puzzle": {
+        "reviewed": true,
+        "photoOnly": true,
+        "title": "The Mini Rift Valley",
+        "intro": "A low strip sits between two higher sides. Think of it as a tiny landscape model: which part is the valley, and what would happen if a central block dropped?",
+        "reward": "Valley detective",
+        "takeaway": "A rift valley has a lowered region associated with extension and faulting. This engineered drain shows the low-middle shape only. It does not demonstrate normal faults, tectonic stretching, a transform fault or an ocean trench.",
+        "steps": [
+          {
+            "type": "field",
+            "title": "Find the two high sides",
+            "prompt": "Stay on a safe public walkway away from the drain. Identify the higher side on the left and the higher side on the right of the low strip; use the reference photo at the nearby stop if you cannot see safely. On our game map, assign 10 m from the centre to each side.",
+            "inputs": [
+              {
+                "label": "Higher sides bordering the low strip",
+                "min": 2,
+                "max": 2,
+                "unit": "sides",
+                "integer": true
+              }
+            ],
+            "operation": "multiply",
+            "formula": "Model cross-valley span = sides counted × 10 m",
+            "resultLabel": "Model span in metres",
+            "tolerance": 0.11,
+            "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+            "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
+            "factor": 10
+          },
+          {
+            "type": "hotspot",
+            "title": "Find the low ground",
+            "prompt": "Tap the floor of the narrow channel in the lower half of the photo, between the two higher edges.",
+            "x": 70,
+            "y": 76,
+            "radius": 16,
+            "hint": "Look inside the channel, below the pipe. Do not select the top of the white wall.",
+            "explanation": "The lower strip is the useful shape comparison. The actual feature is an open drain and is not a place to enter."
+          },
+          {
+            "type": "choice",
+            "title": "Choose the simplest analogy",
+            "prompt": "Which description best matches what is visible?",
+            "options": [
+              "A low strip between higher sides, like a miniature valley",
+              "Two sides sliding past each other with a proven offset",
+              "Volcanoes erupting along the pipe"
+            ],
+            "correct": 0,
+            "hint": "The photograph clearly shows a depression. It does not show sideways movement.",
+            "explanation": "A rift-valley shape is a better beginner analogy here than a transform fault. Geological faulting itself is not established."
+          },
+          {
+            "type": "number",
+            "title": "Lower the model block",
+            "prompt": "In a separate model, both sides stay at height 10 cm and the middle block drops to 7 cm. How much lower is the middle? These values are supplied for the puzzle, not measured from the drain.",
+            "answer": 3,
+            "tolerance": 0,
+            "unit": "cm",
+            "hint": "Subtract the middle height from the side height: 10 − 7.",
+            "explanation": "The central block is 3 cm lower. This illustrates relative relief without asking you to measure an unsafe drain."
+          }
+        ],
+        "requiresArrival": true
+      }
+    },
+    {
+      "id": "provided-20261124-additional-04",
+      "lat": 29.8662423,
+      "lng": 77.9002154,
+      "name": "Concentric layers",
+      "feature": "Concentric layers",
+      "kind": "Campus look-alike / analogue",
+      "notes": "Nested planting bands create a simple map-view analogy for concentric layer boundaries. Their pattern alone cannot distinguish a geological dome from a basin; no rock ages or bedding dips are supplied.",
+      "other": "Supplied GPS: latitude 29.8662423, longitude 77.9002154; altitude 280.3909281 m as displayed (GPS estimate; datum and accuracy unknown). The clean photograph and its matching location screenshot describe the same garden, so it is added once.",
+      "task": "",
+      "answerType": "auto",
+      "unit": "",
+      "safety": "Photo-assisted mission from a nearby safe public viewing area. This planting island borders roads; do not cross traffic to reach it, enter the beds or handle roadside/electrical installations. Use the supplied photo.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "answer": null,
+      "tolerance": null,
+      "photos": [
+        {
+          "name": "additional-04.png",
+          "src": "assets/station-10-0.jpg"
+        }
+      ],
+      "puzzle": {
+        "reviewed": true,
+        "photoOnly": true,
+        "title": "The Garden Rings",
+        "intro": "The gardeners have drawn a map-like pattern with plants. Follow the nested bands and discover how a top-down pattern can resemble geological layers.",
+        "reward": "Pattern mapper",
+        "takeaway": "Nested bands can help us visualise rock-layer boundaries on a map. To distinguish a real dome from a basin, we would need more evidence, such as dip directions and layer ages. Here the feature is simply concentric layers.",
+        "steps": [
+          {
+            "type": "field",
+            "title": "Read the garden bands",
+            "prompt": "From a permitted pavement, count the nested planting zones from the green centre outward. Do not cross traffic or enter the island. Use the reference photo at the nearby stop if needed. For our miniature map, assign each zone a width of 2 m.",
+            "inputs": [
+              {
+                "label": "Planting zones counted",
+                "min": 3,
+                "max": 5,
+                "unit": "zones",
+                "integer": true
+              }
+            ],
+            "operation": "multiply",
+            "formula": "Model centre-to-edge distance = zones counted × 2 m",
+            "resultLabel": "Model distance in metres",
+            "tolerance": 0.11,
+            "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+            "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
+            "factor": 2
+          },
+          {
+            "type": "hotspot",
+            "title": "Find the inner zone",
+            "prompt": "Tap the broad green planted area enclosed by the inner hedge.",
+            "x": 51,
+            "y": 46,
+            "radius": 15,
+            "hint": "Look for the wide green centre, inside the thin yellow-green border.",
+            "explanation": "You found the inner zone. The different planting bands can stand in for different layers on a teaching map."
+          },
+          {
+            "type": "choice",
+            "title": "Read the pattern",
+            "prompt": "Which simple pattern do the planting bands make?",
+            "options": [
+              "Nested bands, with one zone enclosed by another",
+              "A single straight crack through every layer",
+              "Two layers sliding horizontally past each other"
+            ],
+            "correct": 0,
+            "hint": "Follow a planting boundary around the green centre.",
+            "explanation": "The enclosed, nested bands are visible. We do not need to assign a complicated geological name to enjoy that map pattern."
+          },
+          {
+            "type": "fieldnote",
+            "title": "Sketch a tiny geological map",
+            "prompt": "Using the photo, sketch or describe the inner green zone and two surrounding boundaries. Give each zone a different colour or letter. Do not walk into the traffic island.",
+            "hint": "A simple labelled drawing is enough. The outer curb is a road edge, not automatically another geological layer.",
+            "explanation": "Your field-journal entry turns a familiar campus pattern into a simple map. The app records this observation without claiming that the garden is real rock strata."
+          }
+        ],
+        "requiresArrival": true
+      }
+    },
+    {
+      "id": "provided-20261124-photo-01",
+      "photos": [
+        {
+          "name": "vertical-columns-correct-photo.png",
+          "src": "assets/station-11-0.jpg"
+        }
+      ],
+      "name": "Columnar jointing",
+      "lat": 29.8625,
+      "lng": 77.8975,
+      "feature": "Columnar jointing",
+      "kind": "Campus look-alike / analogue",
+      "notes": "The upright grey facade projections and their nearly parallel edges resemble columns separated by vertical joint surfaces. They are architectural elements, not natural columnar-jointed rock.",
+      "strike": null,
+      "dip": null,
+      "dipDirection": null,
+      "other": "",
+      "task": "",
+      "answerType": "auto",
+      "answer": null,
+      "tolerance": null,
+      "unit": "",
+      "safety": "View only from a permitted ground-level pedestrian space. Keep doors and paths clear. Do not climb, touch facade elements or enter restricted building areas.",
+      "puzzle": {
+        "reviewed": true,
+        "title": "The Vertical Columns",
+        "intro": "A facade has a set of tall grey shapes hiding between its windows. Follow their edges and discover what makes a joint different from a fault.",
+        "reward": "Joint pattern finder",
+        "takeaway": "A joint is a fracture with no appreciable displacement across it. Columnar jointing can divide rock into columns. The building is a visual analogy for column-like shapes and vertical boundaries; the photo does not establish natural joints, basalt or fault movement.",
+        "steps": [
+          {
+            "type": "field",
+            "title": "Count the upright fins",
+            "prompt": "From a permitted walkway, find the row of three narrow grey fins near the middle of the facade. Count those fins, ignoring the large grey tower. Each fin has two long upright side edges. Keep entrances clear.",
+            "inputs": [
+              {
+                "label": "Narrow fins counted",
+                "min": 3,
+                "max": 3,
+                "unit": "fins",
+                "integer": true
+              }
+            ],
+            "operation": "multiply",
+            "formula": "Upright side edges = fins counted × 2",
+            "resultLabel": "Total upright side edges",
+            "tolerance": 0.11,
+            "hint": "Make a rough observation, then use the rule in the Work it out box. Your calculation is checked against your own readings, not a secret exact measurement.",
+            "explanation": "You recorded a local observation and used it in a calculation. Your estimate can differ from another team’s; a consistent method and correct calculation matter.",
+            "factor": 2
+          },
+          {
+            "type": "hotspot",
+            "title": "Find a vertical trace",
+            "prompt": "Find the row of THREE narrow grey fins near the middle of the building. Tap the middle of the RIGHTMOST of those three fins.",
+            "x": 56.5,
+            "y": 53,
+            "radius": 8,
+            "hint": "Ignore the large grey tower on the far right. Look at the small fins below the middle windows.",
+            "explanation": "The upright fin edge gives us a vertical trace to compare with a joint pattern. It is an architectural edge, not an observed rock fracture."
+          },
+          {
+            "type": "choice",
+            "title": "Joint or fault?",
+            "prompt": "In real rock, what extra evidence would make a fracture a fault rather than just a joint?",
+            "options": [
+              "Movement or displacement across the fracture",
+              "The fact that it looks grey",
+              "The presence of a nearby window"
+            ],
+            "correct": 0,
+            "hint": "Think about what the two sides have done relative to each other.",
+            "explanation": "Displacement is the key distinction. Long vertical lines alone do not establish fault movement."
+          },
+          {
+            "type": "number",
+            "title": "Check an ideal vertical plane",
+            "prompt": "For an ideal vertical joint plane in a teaching model, what is its angle to horizontal? This is a geometry question, not a dip measured from the photograph.",
+            "answer": 90,
+            "tolerance": 0,
+            "unit": "degrees",
+            "hint": "Horizontal is 0°. A vertical plane makes a right angle with it.",
+            "explanation": "The angle is 90°. A line in a perspective photograph is not enough to establish the full orientation of a real geological plane."
+          },
+          {
+            "type": "fieldnote",
+            "title": "Follow a set of traces",
+            "prompt": "If you can safely view the facade from a permitted walkway, describe two upright grey edges and whether they appear roughly parallel. Otherwise use the photo. Keep your observation separate from the geological analogy.",
+            "hint": "Describe the lines you see; you do not need to identify a rock type or enter the building.",
+            "explanation": "Your field note records the repeated pattern without treating manufactured columns as natural rock."
+          }
+        ],
+        "requiresArrival": true
+      }
+    }
+  ]
+}

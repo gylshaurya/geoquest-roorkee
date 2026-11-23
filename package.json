@@ -1,0 +1,1 @@
+{"name":"geoquest-roorkee","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","test":"node --test tests/*.test.js","check":"npm test && npm run build","dev":"python3 -m http.server 4175 --directory public"},"engines":{"node":">=20"}}
