@@ -22,6 +22,7 @@ export function fieldExpected(step,v) {
 }
 export function checkField(step,readings,answer) {
  if(readings.length!==step.inputs.length||readings.some((v,i)=>!Number.isFinite(v)||v<step.inputs[i].min||v>step.inputs[i].max||(step.inputs[i].integer&&!Number.isInteger(v)))) return {ok:false,reason:'readings'};
+ if(readings.some((v,i)=>step.inputs[i].reference!==undefined&&Math.abs(v-step.inputs[i].reference)>(step.inputs[i].referenceTolerance??0)))return {ok:false,reason:'reference'};
  const expected=fieldExpected(step,readings);
  return {ok:Number.isFinite(answer)&&Number.isFinite(expected)&&Math.abs(answer-expected)<=step.tolerance+1e-9,reason:'calculation',expected};
 }
@@ -47,5 +48,5 @@ export function saveProgress(storage,progress){storage.setItem('geoquest-progres
 export function loadProgress(storage){try{const p=JSON.parse(storage.getItem('geoquest-progress-v1'));return p?.version===PROGRESS_VERSION&&p.completed&&typeof p.completed==='object'?p.completed:{};}catch{return {};}}
 export function completeRecord(session,now=Date.now()) {
  if(!arrivalValid(session.arrival,now)||session.index<session.station.steps.length)throw Error('Finish the on-site tasks first');
- return {at:new Date(now).toISOString(),xp:session.station.steps.length*40,answers:session.answers,arrival:{distance:Math.round(session.arrival.distance),accuracy:Math.round(session.arrival.accuracy)}};
+ return {at:new Date(now).toISOString(),xp:session.answers.reduce((sum,a)=>sum+(a.correct&&a.attempts===1?40:20),0),answers:session.answers,arrival:{distance:Math.round(session.arrival.distance),accuracy:Math.round(session.arrival.accuracy)}};
 }

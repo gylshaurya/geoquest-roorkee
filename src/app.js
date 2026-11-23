@@ -7,7 +7,8 @@ const defaultLocate = () => new Promise((resolve,reject) => {
  if(!navigator.geolocation){reject({code:0});return;}
  navigator.geolocation.getCurrentPosition(resolve,reject,{enableHighAccuracy:true,maximumAge:15000,timeout:12000});
 });
-export async function createGame({ locate=defaultLocate, storage=window.localStorage }={}) {
+export async function createGame({ locate=defaultLocate, storage }={}) {
+ if(!storage){try{storage=window.localStorage;}catch{storage={getItem:()=>null,setItem:()=>{throw Error('Storage unavailable');}};} }
  let stations=[],progress=loadProgress(storage),session=null,map;
  let toastTimer;
  function toast(message){$('#toast').textContent=message;$('#toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').hidden=true,5000);}
