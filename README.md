@@ -1,0 +1,29 @@
+# GeoQuest Roorkee
+
+A phone-friendly field game across IIT Roorkee. Follow the winding discovery trail, open a photo checkpoint, check your location, and solve short observation tasks. Every answer includes a geology lesson. Eleven checkpoints include folds, layers, joints and other geological shape models.
+
+## Run locally
+
+Requires Node.js 20 or newer. Run `npm ci`, then `npm run dev`. Open http://127.0.0.1:4175. Run `npm run check` for tests and a static build. Vercel serves the generated `dist` directory.
+
+## Playing
+
+Players choose any checkpoint, allow location access, and reach an allowed public viewing area within about 80 m of its pin. Readings use simple counts or rough angles. The game checks calculations against the readings entered. The first tower has 10 complete V frames and 20 sloping sides. Levels reveal geological names through multiple-choice questions, rather than titles.
+
+Progress and field notes stay in the player's browser. No account or game backend is required. Location checks run only when requested. They are approximate checks, not secure attendance verification. Nothing runs in the background. The game does not store raw player coordinates. Map imagery is fetched from Esri.
+
+Do not enter roads, drains, work areas, planted beds, electrical enclosures or restricted places. Observe from safe allowed paths. The winding trail is a game menu, not a surveyed walking route. Organisers should check access before a field session.
+
+## Content
+
+`public/stations.json` contains the reviewed station data, neutral titles, photos, tasks, answer rules and lessons. `public/assets` contains the supplied campus photos. Buildings, plants and drains are teaching analogies, not claims of natural geological structures. Some tasks use stated imaginary model values. Photo angles are apparent shapes, not reliable three-dimensional geological measurements.
+
+`src/core.js` contains the answer and location rules. `src/app.js` runs the game. `src/map.js` provides satellite imagery with a soft campus focus. Close zoom uses enlarged imagery so unavailable high-resolution tiles do not produce blank areas.
+
+## Verification
+
+`npm test` covers all 11 field calculations, content shape, image targets, location boundaries, expiry, completion, storage and the 10-frame correction. `tests/harness.html` injects simulated location only for local browser QA. It is not included in the build. Public pages have no practice or test mode, including when `?test=1` is added.
+
+Geology background: [USGS volcano education](https://www.usgs.gov/programs/VHP/volcanoes-can-affect-climate), [NPS geological structures](https://www.nps.gov/subjects/geology/structural-geology.htm). Lessons simplify concepts for beginners.
+
+Leaflet is distributed under its BSD 2-Clause license. See `public/vendor/LICENSE`. Satellite and map credits remain visible in the game. Campus photographs were supplied for this educational project.
