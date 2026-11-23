@@ -1,6 +1,6 @@
 # GeoQuest Roorkee
 
-Play: https://geoquest-roorkee.vercel.app
+Play: https://geoquest-iitr.vercel.app
 
 Source: https://github.com/gylshaurya/geoquest-roorkee
 
