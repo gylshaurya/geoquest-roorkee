@@ -991,7 +991,34 @@
             "title": "Read the saved measurement",
             "text": "The saved tilt is 36 degrees. Its complement is 54 degrees. That calculation does not identify which surface was measured."
           },
-          "id": "8-5"
+          "id": "8-5",
+          "measurementReveal": {
+            "image": "assets/measurement-triangle.png",
+            "alt": "Your original measurement screenshot showing 36 degrees of tilt and a 276 degree direction reading.",
+            "title": "Read your measurement screenshot",
+            "items": [
+              {
+                "label": "36°: the tilt reading",
+                "text": "This is the saved tilt used in your puzzle. Dip means how steeply a plane slopes down from horizontal. A horizontal plane has 0° dip; a vertical plane has 90°."
+              },
+              {
+                "label": "276°: the direction reading",
+                "text": "Bearings run clockwise from north: north is 0°, east 90°, south 180°, and west 270°. This reading points roughly west. The screenshot does not show whether this box is set to strike or dip direction, so we keep it as a direction reading."
+              },
+              {
+                "label": "93°: the small compass dial",
+                "text": "This is a compass heading, not the tilt used in this puzzle. Keep direction and steepness separate."
+              },
+              {
+                "label": "The red symbol",
+                "text": "This graphic shows the plane’s orientation. In a standard strike-and-dip symbol, the long line follows strike and the short tick points down the slope. Strike runs along a horizontal line on the plane; dip direction points downhill, at a right angle to strike."
+              },
+              {
+                "label": "Your calculation",
+                "text": "90° − 36° = 54°. You worked out the angle left between the saved tilt and vertical."
+              }
+            ]
+          }
         },
         {
           "type": "choice",
@@ -1251,7 +1278,34 @@
             "title": "Separate compass and tilt",
             "text": "A compass bearing describes a direction around the horizon. An tilt describes tilt. The two readings answer different questions."
           },
-          "id": "7-5"
+          "id": "7-5",
+          "measurementReveal": {
+            "image": "assets/measurement-roadside.png",
+            "alt": "Your original measurement screenshot showing 37 degrees of tilt and a 209 degree direction reading.",
+            "title": "Read your measurement screenshot",
+            "items": [
+              {
+                "label": "37°: the tilt reading",
+                "text": "This is the saved tilt used in your puzzle. Dip means how steeply a plane slopes down from horizontal. A horizontal plane has 0° dip; a vertical plane has 90°."
+              },
+              {
+                "label": "209°: the direction reading",
+                "text": "Bearings run clockwise from north: north is 0°, east 90°, south 180°, and west 270°. This reading points south-southwest. The screenshot does not show whether this box is set to strike or dip direction, so we keep it as a direction reading."
+              },
+              {
+                "label": "28°: the small compass dial",
+                "text": "This is a compass heading, not the tilt used in this puzzle. Keep direction and steepness separate."
+              },
+              {
+                "label": "The red symbol",
+                "text": "This graphic shows the plane’s orientation. In a standard strike-and-dip symbol, the long line follows strike and the short tick points down the slope. Strike runs along a horizontal line on the plane; dip direction points downhill, at a right angle to strike."
+              },
+              {
+                "label": "Your calculation",
+                "text": "90° − 37° = 53°. You worked out the angle left between the saved tilt and vertical."
+              }
+            ]
+          }
         }
       ],
       "featureLabel": "Volcanic arc"
