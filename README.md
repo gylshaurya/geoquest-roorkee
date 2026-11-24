@@ -1,4 +1,4 @@
-# GeoQuest Roorkee
+# What's Underground
 
 Play: https://geoquest-iitr.vercel.app
 

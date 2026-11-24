@@ -45,6 +45,7 @@ export function validateStations(stations) {
  }
  return stations;
 }
+// Keep the original storage key so the app rename preserves players' progress.
 export function saveProgress(storage,progress){storage.setItem('geoquest-progress-v1',JSON.stringify({version:PROGRESS_VERSION,completed:progress}));}
 export function loadProgress(storage){try{const p=JSON.parse(storage.getItem('geoquest-progress-v1'));return p?.version===PROGRESS_VERSION&&p.completed&&typeof p.completed==='object'?p.completed:{};}catch{return {};}}
 export function completeRecord(session,now=Date.now(),{demo=false}={}) {
