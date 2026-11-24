@@ -1003,10 +1003,6 @@
                 "text": "Bearings run clockwise from north: north is 0°, east 90°, south 180°, and west 270°. This reading points roughly west. The screenshot does not show whether this box is set to strike or dip direction, so we keep it as a direction reading."
               },
               {
-                "label": "93°: the small compass dial",
-                "text": "This is a compass heading, not the tilt used in this puzzle. Keep direction and steepness separate."
-              },
-              {
                 "label": "The red symbol",
                 "text": "This graphic shows the plane’s orientation. In a standard strike-and-dip symbol, the long line follows strike and the short tick points down the slope. Strike runs along a horizontal line on the plane; dip direction points downhill, at a right angle to strike."
               },
