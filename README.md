@@ -34,3 +34,11 @@ Leaflet is distributed under its BSD 2-Clause license. See `public/vendor/LICENS
 ## Browser checks
 
 All 11 levels were completed through the real controls in the local QA page with injected location fixes. Checks included wrong multiple-choice answers, wrong and corrected frame calculations, keyboard photo targets, field notes, rewards, journal entries and reload persistence. Phone layouts were checked at 320 and 390 px, plus desktop at 1280 px. Denied location access kept the start button locked. Actual GPS accuracy and safe access still depend on campus conditions and were not field-tested.
+
+## Measured angles and stereonet
+
+The Blue Triangle and Roadside Peaks now compare a player's angle with the recorded field tilts of 36° and 37°. Different estimates are accepted when the absolute difference is calculated correctly. The Blue Triangle carries its earlier reading into the comparison, then uses it as the initial trial dip in a stereonet task. Original screenshots appear with a side-by-side reading summary.
+
+The Blue Triangle has a lower-hemisphere equal-angle stereonet with live dip and dip-direction controls, a great circle and pole for each plane, and a reference to match. It calculates right-hand-rule strike from dip direction and asks how the pole moves as dip increases. For this exercise, 276° is explicitly adopted as dip direction, giving strike 186° and dip 36°. The screenshot's bearing setting itself is not confirmed. Plotting follows the [Purdue stereographic projection notes](https://web.ics.purdue.edu/~nowack/geos557/lecture17-dir/lecture17.htm) and [Rocscience projection explanation](https://www.rocscience.com/help/dips/v9/documentation/stereonet-2d/projection/equal-area-equal-angle-projection-method).
+
+Geometry tests cover cardinal directions, limiting planes, unit-vector geometry, plane/pole orthogonality, wraparound bearings and answer validation.
