@@ -922,8 +922,8 @@
         },
         {
           "type": "field",
-          "title": "Estimate a limb direction",
-          "prompt": "Estimate one outer blue member’s angle to horizontal using the photo. You can use a phone angle tool as a sighting guide.",
+          "title": "Make your own angle estimate",
+          "prompt": "Estimate one outer blue member’s angle to horizontal. Record your angle and work out its complement. Keep the reading: you will compare it with our field measurement later.",
           "inputs": [
             {
               "label": "Estimated slope angle",
@@ -979,27 +979,24 @@
           "id": "8-4"
         },
         {
-          "type": "number",
-          "title": "Use the recorded tilt",
-          "prompt": "The saved main tilt is 36°. What angle completes it to a right angle of 90°? Use the recorded value, not a new measurement of the steel frame.",
-          "answer": 54,
-          "tolerance": 0,
-          "unit": "degrees",
-          "hint": "Work out 90 − 36.",
-          "explanation": "The complementary angle is 54°. The small 93° compass dial is a different reading; it must not be treated as a dip angle.",
+          "type": "field",
+          "title": "Compare your angle with ours",
+          "prompt": "The tilt measured during our campus visit was 36°. Use your angle estimate from earlier in this level. How many degrees apart are the two readings? A different reading is fine. We are checking your comparison, not asking you to copy ours.",
+          "tolerance": 0.11,
+          "hint": "For example, if your reading is 41° and ours is 36°, the difference is 5°.",
           "lesson": {
-            "title": "Read the saved measurement",
-            "text": "The saved tilt is 36 degrees. Its complement is 54 degrees. That calculation does not identify which surface was measured."
+            "title": "Compare readings, not just answers",
+            "text": "Our measured tilt was 36 degrees. Your estimate may differ because of the viewing angle, the part you chose, or how you used the tool. The difference tells you how far apart the readings are."
           },
           "id": "8-5",
           "measurementReveal": {
             "image": "assets/measurement-triangle.png",
             "alt": "Your original measurement screenshot showing 36 degrees of tilt and a 276 degree direction reading.",
-            "title": "Read your measurement screenshot",
+            "title": "Our measurement, next to yours",
             "items": [
               {
-                "label": "36°: the tilt reading",
-                "text": "This is the saved tilt used in your puzzle. Dip means how steeply a plane slopes down from horizontal. A horizontal plane has 0° dip; a vertical plane has 90°."
+                "label": "36°: our measured tilt",
+                "text": "This tilt was measured during our campus visit. Compare it with your own reading. Dip describes a plane’s slope from horizontal: 0° is flat and 90° is vertical."
               },
               {
                 "label": "276°: the direction reading",
@@ -1014,10 +1011,40 @@
                 "text": "This graphic shows the plane’s orientation. In a standard strike-and-dip symbol, the long line follows strike and the short tick points down the slope. Strike runs along a horizontal line on the plane; dip direction points downhill, at a right angle to strike."
               },
               {
-                "label": "Your calculation",
-                "text": "90° − 36° = 54°. You worked out the angle left between the saved tilt and vertical."
+                "label": "Why readings can differ",
+                "text": "A sighting angle in a photo may look different from a tool reading on a surface. Comparing them helps you notice the effect of perspective and measurement method."
               }
             ]
+          },
+          "inputs": [
+            {
+              "label": "Your tilt measurement",
+              "min": 0,
+              "max": 90,
+              "unit": "degrees",
+              "integer": false
+            }
+          ],
+          "operation": "referenceDifference",
+          "measuredDip": 36,
+          "formula": "Difference = the larger of your reading and 36° minus the smaller",
+          "resultLabel": "Difference between the two readings in degrees",
+          "prefillFrom": "8-2"
+        },
+        {
+          "id": "8-net",
+          "type": "stereonet",
+          "title": "Turn your reading into a 3-D view",
+          "prompt": "A stereonet puts a plane’s 3-D direction and tilt on a circle. Try changing the purple plane, then match the green reference: dip 36° towards 276°. Finally, answer what happens to the pole as dip increases.",
+          "dip": 36,
+          "dipDirection": 276,
+          "tolerance": 2,
+          "prefillFrom": "8-5",
+          "convention": "For this plotting activity, use the screenshot’s 276° bearing as the dip direction. With the right-hand rule, strike is 186°. This is our plotting convention; the screenshot does not label the bearing setting.",
+          "hint": "Set dip to 36° and dip direction to 276°. The purple and green arcs should overlap. Try increasing dip and watch the dot move towards the circle’s edge.",
+          "lesson": {
+            "title": "A circle can show a plane in 3-D",
+            "text": "The arc is the plane’s great circle. The dot is its pole, a line at 90 degrees to the plane. In this lower-hemisphere net, a steeper plane moves its pole towards the rim. Strike follows the horizontal direction; dip points down the plane."
           }
         },
         {
@@ -1033,8 +1060,8 @@
           "hint": "Separate the visible manufactured shape from a geological interpretation.",
           "explanation": "An anticline needs age relationships as well as appropriate geometry. We keep this station’s feature simple: an arch-shaped fold model.",
           "lesson": {
-            "title": "Read the saved measurement",
-            "text": "The saved tilt is 36 degrees. Its complement is 54 degrees. That calculation does not identify which surface was measured."
+            "title": "A model needs more than a shape",
+            "text": "A frame can help us picture a fold. Rock-layer ages and reliable plane measurements would be needed to interpret a real geological fold."
           },
           "id": "8-6"
         }
@@ -1240,7 +1267,7 @@
           "y": 74,
           "radius": 15,
           "hint": "Look along the loose-earth ridge between the road and the dark excavated trench.",
-          "explanation": "The raised mounds provide the model. The trench and road are real hazards; you do not need to go there.",
+          "explanation": "The raised mounds stand in for volcanic centres in this model.",
           "lesson": {
             "title": "Not every volcano belongs to an arc",
             "text": "Some volcanoes form above hot spots or at spreading plate boundaries. A line of volcanoes needs more context before it is called an arc."
@@ -1266,27 +1293,24 @@
           "id": "7-4"
         },
         {
-          "type": "number",
-          "title": "Read the tilt, not the compass",
-          "prompt": "The saved main tilt reading is 37°. How far is that from vertical (90°)? Use the saved reading.",
-          "answer": 53,
-          "tolerance": 0,
-          "unit": "degrees",
-          "hint": "Subtract the tilt from 90: 90 − 37.",
-          "explanation": "The result is 53°. The small 28° dial is a compass reading, not the main tilt. The 209° bearing is retained without guessing its angle convention.",
+          "type": "field",
+          "title": "Compare your angle with ours",
+          "prompt": "The tilt measured during our campus visit was 37°. Estimate the tilt of the soil face beside the trench using the photo. How many degrees apart are the two readings? A different reading is fine. We are checking your comparison, not asking you to copy ours.",
+          "tolerance": 0.11,
+          "hint": "For example, if your reading is 42° and ours is 37°, the difference is 5°.",
           "lesson": {
-            "title": "Separate compass and tilt",
-            "text": "A compass bearing describes a direction around the horizon. An tilt describes tilt. The two readings answer different questions."
+            "title": "Compare readings, not just answers",
+            "text": "Our measured tilt was 37 degrees. Your estimate may differ because of the viewing angle, the part you chose, or how you used the tool. The difference tells you how far apart the readings are."
           },
           "id": "7-5",
           "measurementReveal": {
             "image": "assets/measurement-roadside.png",
             "alt": "Your original measurement screenshot showing 37 degrees of tilt and a 209 degree direction reading.",
-            "title": "Read your measurement screenshot",
+            "title": "Our measurement, next to yours",
             "items": [
               {
-                "label": "37°: the tilt reading",
-                "text": "This is the saved tilt used in your puzzle. Dip means how steeply a plane slopes down from horizontal. A horizontal plane has 0° dip; a vertical plane has 90°."
+                "label": "37°: our measured tilt",
+                "text": "This tilt was measured during our campus visit. Compare it with your own reading. Dip describes a plane’s slope from horizontal: 0° is flat and 90° is vertical."
               },
               {
                 "label": "209°: the direction reading",
@@ -1301,11 +1325,24 @@
                 "text": "This graphic shows the plane’s orientation. In a standard strike-and-dip symbol, the long line follows strike and the short tick points down the slope. Strike runs along a horizontal line on the plane; dip direction points downhill, at a right angle to strike."
               },
               {
-                "label": "Your calculation",
-                "text": "90° − 37° = 53°. You worked out the angle left between the saved tilt and vertical."
+                "label": "Why readings can differ",
+                "text": "A sighting angle in a photo may look different from a tool reading on a surface. Comparing them helps you notice the effect of perspective and measurement method."
               }
             ]
-          }
+          },
+          "inputs": [
+            {
+              "label": "Your tilt measurement",
+              "min": 0,
+              "max": 90,
+              "unit": "degrees",
+              "integer": false
+            }
+          ],
+          "operation": "referenceDifference",
+          "measuredDip": 37,
+          "formula": "Difference = the larger of your reading and 37° minus the smaller",
+          "resultLabel": "Difference between the two readings in degrees"
         }
       ],
       "featureLabel": "Volcanic arc"

@@ -18,7 +18,7 @@ export function assessArrival(position,station,now=Date.now()) {
 }
 export function arrivalValid(arrival,now=Date.now()) {return !!arrival?.ok&&now>=arrival.at&&now-arrival.at<=ARRIVAL_AGE;}
 export function fieldExpected(step,v) {
- switch(step.operation){case 'multiply':return v[0]*step.factor;case 'difference':return Math.abs(v[0]-v[1]);case 'complement':return 90-v[0];case 'ratio':return v[0]/v[1];case 'average':return v[1]/v[0];case 'spacing':return (v[0]-1)*step.factor;default:throw Error('Unknown calculation');}
+ switch(step.operation){case 'multiply':return v[0]*step.factor;case 'referenceDifference':return Math.abs(v[0]-step.measuredDip);case 'difference':return Math.abs(v[0]-v[1]);case 'complement':return 90-v[0];case 'ratio':return v[0]/v[1];case 'average':return v[1]/v[0];case 'spacing':return (v[0]-1)*step.factor;default:throw Error('Unknown calculation');}
 }
 export function checkField(step,readings,answer) {
  if(readings.length!==step.inputs.length||readings.some((v,i)=>!Number.isFinite(v)||v<step.inputs[i].min||v>step.inputs[i].max||(step.inputs[i].integer&&!Number.isInteger(v)))) return {ok:false,reason:'readings'};
@@ -38,8 +38,9 @@ export function validateStations(stations) {
    if(!x.lesson?.title||!x.lesson?.text||!x.prompt||!x.id)throw Error('Missing lesson');
    if(x.type==='choice'&&(!Number.isInteger(x.correct)||x.correct<0||x.correct>=x.options.length))throw Error('Invalid choice');
    if(x.type==='field'&&(!x.inputs.length||x.inputs.some(i=>!Number.isFinite(i.min)||!Number.isFinite(i.max)||i.min>i.max)))throw Error('Invalid field task');
+   if(x.type==='stereonet'&&(!Number.isFinite(x.dip)||x.dip<0||x.dip>90||!Number.isFinite(x.dipDirection)||x.dipDirection<0||x.dipDirection>=360))throw Error('Invalid stereonet reference');
    if(x.type==='hotspot'&&![x.x,x.y,x.radius].every(Number.isFinite))throw Error('Invalid image target');
-   if(!['field','choice','number','hotspot','fieldnote'].includes(x.type))throw Error('Unknown step');
+   if(!['field','choice','number','hotspot','fieldnote','stereonet'].includes(x.type))throw Error('Unknown step');
   }
  }
  return stations;
